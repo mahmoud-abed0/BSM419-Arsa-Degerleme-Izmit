@@ -10,6 +10,7 @@
 | **Ders / Course** | BSM419 / CME434 Coğrafi Bilgi Sistemleri — Karabük Üniversitesi, Bilgisayar Mühendisliği Bölümü |
 | **Öğrenciler / Students** | Mahmoud M H Abed (2110205622) · Ahmad Shadab Nazari (2110205502) · Faizullah Faizy (2010205652) |
 | **Danışman** | Danışman: Dr. Öğr. Üyesi Sohaib K. M. Abujayyab |
+| **GEE betiği / GEE script** | https://code.earthengine.google.com/4e538bf9a6c7eccf8b816d1b9ede5e73 (same code as `gee/izmit_arsa_features_gee.js`) |
 | **Web uygulaması / Hosted app** | https://YOUR-APP.streamlit.app  *(fill in after deployment)* |
 | **Zenodo DOI** | https://doi.org/10.5281/zenodo.XXXXXXX *(fill in after the release)* |
 

@@ -214,6 +214,8 @@ def build(demo: bool):
     r.p(f"Zenodo DOI: {('https://doi.org/' + C.ZENODO_DOI) if C.ZENODO_DOI else '[Zenodo DOI]'}", size=10,
         align=WD_ALIGN_PARAGRAPH.CENTER)
     r.p(f"Web application: {C.APP_URL or '[Streamlit app URL]'}", size=10, align=WD_ALIGN_PARAGRAPH.CENTER)
+    if getattr(C, "GEE_URL", ""):
+        r.p(f"Google Earth Engine script: {C.GEE_URL}", size=10, align=WD_ALIGN_PARAGRAPH.CENTER)
     r.p(date.today().strftime("%d %B %Y"), size=11, align=WD_ALIGN_PARAGRAPH.CENTER)
     r.page_break()
 
@@ -300,7 +302,8 @@ def build(demo: bool):
     r.h("4. Feature engineering")
     r.p("Following earlier hedonic and machine-learning land-valuation studies, 22 features that influence land value "
         f"were prepared (Table {r.tab + 1}): five listing attributes, ten remote-sensing and terrain layers from Google Earth "
-        f"Engine and seven accessibility distances from OpenStreetMap. The GEE layers were averaged over {C.GRID_M} m cells "
+        f"Engine" + (f" (script: {C.GEE_URL})" if getattr(C, "GEE_URL", "") else "")
+        + f" and seven accessibility distances from OpenStreetMap. The GEE layers were averaged over {C.GRID_M} m cells "
         "(UTM 35N), and the spectral, built-up and night-light layers were then averaged within 500 m of each cell, "
         "so each value describes the neighbourhood of the parcel. OSM distances are the straight-line distance from each "
         f"{C.GRID_M} m cell centre to the nearest feature. All 18 layers are stored in one GeoTIFF in the backend "
@@ -326,7 +329,9 @@ def build(demo: bool):
     r.p(f"All features were joined to the listing points, one row per listing: value_points.gpkg / value_points.shp "
         f"(points with every attribute), regression_dataset.csv (point_id, latitude, longitude, x, y in EPSG:32635, "
         f"unit_tl_m2 and all feature columns) and data_dictionary.md (name, unit and source of each column). The final "
-        f"dataset has {len(data)} listings.")
+        f"dataset has {len(data)} listings. In these public files the listing number (ilan_no) is replaced by an "
+        f"anonymous point_id, because the project rules say that İlan No and URLs must not be published on GitHub or "
+        f"Zenodo; the private appendix links every point_id to its ilan_no and URL.")
     if moran:
         r.p(f"Global Moran's I of log unit price with 8-nearest-neighbour, row-standardised weights is "
             f"I = {moran['I']:.3f} (expected {moran['E_I']:.3f}, z = {moran['z']:.2f}, pseudo p = {moran['p_sim']:.3f}, "
@@ -488,7 +493,9 @@ def build(demo: bool):
     r.h("10. Links")
     r.bullets([("GitHub repository: ", C.GITHUB_URL or "[link]"),
                ("Zenodo archive (DOI): ", ("https://doi.org/" + C.ZENODO_DOI) if C.ZENODO_DOI else "[DOI]"),
-               ("Hosted web application: ", C.APP_URL or "[link]")])
+               ("Hosted web application: ", C.APP_URL or "[link]")]
+              + ([("Google Earth Engine script: ", C.GEE_URL + " (also gee/izmit_arsa_features_gee.js in the repository)")]
+                 if getattr(C, "GEE_URL", "") else []))
 
     r.h("References")
     for ref in [
