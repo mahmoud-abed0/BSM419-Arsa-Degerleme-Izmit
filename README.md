@@ -11,7 +11,7 @@
 | **Öğrenciler / Students** | Mahmoud M H Abed (2110205622) · Ahmad Shadab Nazari (2110205502) · Faizullah Faizy (2010205652) |
 | **Danışman** | Danışman: Dr. Öğr. Üyesi Sohaib K. M. Abujayyab |
 | **GEE betiği / GEE script** | https://code.earthengine.google.com/4e538bf9a6c7eccf8b816d1b9ede5e73 (same code as `gee/izmit_arsa_features_gee.js`) |
-| **Web uygulaması / Hosted app** | https://YOUR-APP.streamlit.app  *(fill in after deployment)* |
+| **Web uygulaması / Hosted app** | **https://bsm419-arsa-izmit.streamlit.app** |
 | **Zenodo DOI** | https://doi.org/10.5281/zenodo.XXXXXXX *(fill in after the release)* |
 
 The system predicts land value (TL/m²) and a price index (study-area median = 100) for every 50 m cell of the
@@ -35,7 +35,7 @@ municipalities and planners.
 | 5. Global Moran's I and LISA | `src/s5_spatial_autocorr.py` | `results/tables/morans_i.json`, `results/figures/lisa_map.png` |
 | 6. Ridge baseline, Random Forest, XGBoost, LightGBM — tuning, spatial block CV (R², RMSE in TL/m²), SHAP | `src/s6_train.py` | `results/tables/model_comparison.csv`, `models/model_v1.joblib` |
 | 7. Land-value map and price index (50 m grid), mahalle index table | `src/s7_value_map.py` | `results/maps/*.tif`, `results/figures/*.png`, `results/tables/mahalle_index.csv` |
-| Web DSS | `app/streamlit_app.py` | hosted on Streamlit Community Cloud |
+| Web DSS | `app/streamlit_app.py` | hosted on Streamlit Community Cloud: https://bsm419-arsa-izmit.streamlit.app |
 | Report | `src/make_report.py` | `report/BSM419_Final_Report_Arsa_Degerleme.docx` |
 | Notebook | `Arsa_Degerleme_Notebook.ipynb` | the same steps with tables and figures |
 

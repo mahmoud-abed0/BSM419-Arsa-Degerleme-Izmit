@@ -16,7 +16,7 @@ STUDENTS = [  # (name, student number)
 ]
 GITHUB_URL = "https://github.com/mahmoud-abed0/BSM419-Arsa-Degerleme-Izmit"   # fill in after creating it
 GEE_URL = "https://code.earthengine.google.com/4e538bf9a6c7eccf8b816d1b9ede5e73"   # 'Get Link' of the GEE script
-APP_URL = ""            # Streamlit Community Cloud link, after deployment
+APP_URL = "https://bsm419-arsa-izmit.streamlit.app"   # Streamlit Community Cloud
 ZENODO_DOI = ""         # e.g. "10.5281/zenodo.1234567", after the Zenodo release
 
 # ── study area ──
