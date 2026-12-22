@@ -1,7 +1,6 @@
 # Karar Destek için CBS ve Makine Öğrenmesi Tabanlı Arsa Değerleme Sistemi — İzmit (Kocaeli)
 
-<!-- After the Zenodo release, replace XXXXXXX with your DOI number (see RUN_GUIDE_AR.md, step 9) -->
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25541552.svg)](https://doi.org/10.5281/zenodo.25541552)
 
 **GIS and machine-learning based land valuation system for decision support — İzmit district, Kocaeli, Türkiye**
 
@@ -12,7 +11,8 @@
 | **Danışman** | Danışman: Dr. Öğr. Üyesi Sohaib K. M. Abujayyab |
 | **GEE betiği / GEE script** | https://code.earthengine.google.com/4e538bf9a6c7eccf8b816d1b9ede5e73 (same code as `gee/izmit_arsa_features_gee.js`) |
 | **Web uygulaması / Hosted app** | **https://bsm419-arsa-izmit.streamlit.app** |
-| **Zenodo DOI** | https://doi.org/10.5281/zenodo.XXXXXXX *(fill in after the release)* |
+| **Zenodo DOI** | https://doi.org/10.5281/zenodo.25541552 (all versions · v1.0.0: [10.5281/zenodo.25541553](https://doi.org/10.5281/zenodo.25541553)) |
+| **Belgeler / Docs** | Kullanım kılavuzu: [sayfa 1–4](docs/kilavuz_sayfa_1-4.md) · [sayfa 5–8](docs/kilavuz_sayfa_5-8.md) — Katkılar: [Mahmoud](docs/katki_mahmoud.md) · [Ahmad](docs/katki_ahmad.md) · [Faizullah](docs/katki_faizullah.md) |
 
 The system predicts land value (TL/m²) and a price index (study-area median = 100) for every 50 m cell of the
 İzmit district (ilçe) of Kocaeli from manually collected "Satılık Arsa" listings, Google Earth Engine remote-sensing layers and
@@ -86,4 +86,4 @@ websites (manual collection, terms of use respected). Code: MIT licence (`LICENS
 
 Abed, M. M. H., Nazari, A. S., & Faizy, F. (2026). *Karar Destek için CBS ve Makine Öğrenmesi Tabanlı Arsa Değerleme
 Sistemi — İzmit (Kocaeli)* (Danışman: Dr. Öğr. Üyesi Sohaib K. M. Abujayyab) [Software]. Zenodo.
-https://doi.org/10.5281/zenodo.XXXXXXX
+https://doi.org/10.5281/zenodo.25541552

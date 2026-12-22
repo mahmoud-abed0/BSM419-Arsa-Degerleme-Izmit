@@ -14,10 +14,10 @@ STUDENTS = [  # (name, student number)
     ("Ahmad Shadab Nazari", "2110205502"),
     ("Faizullah Faizy", "2010205652"),
 ]
-GITHUB_URL = "https://github.com/mahmoud-abed0/BSM419-Arsa-Degerleme-Izmit"   # fill in after creating it
+GITHUB_URL = "https://github.com/mahmoud-abed0/BSM419-Arsa-Degerleme-Izmit"
 GEE_URL = "https://code.earthengine.google.com/4e538bf9a6c7eccf8b816d1b9ede5e73"   # 'Get Link' of the GEE script
 APP_URL = "https://bsm419-arsa-izmit.streamlit.app"   # Streamlit Community Cloud
-ZENODO_DOI = ""         # e.g. "10.5281/zenodo.1234567", after the Zenodo release
+ZENODO_DOI = "10.5281/zenodo.25541552"   # concept DOI (all versions); v1.0.0 = 10.5281/zenodo.25541553
 
 # ── study area ──
 STUDY_AREA = "İzmit"                     # ilçe (district) of Kocaeli province

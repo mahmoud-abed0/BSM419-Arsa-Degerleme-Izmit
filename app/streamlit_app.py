@@ -1455,6 +1455,7 @@ def main():
             f"<b>Danışman:</b> {C.ADVISOR}<div style='height:.35rem'></div>"
             + "<br>".join(f"• {n}" for n, _ in C.STUDENTS)
             + (f"<div style='height:.35rem'></div><a href='{C.GITHUB_URL}' target='_blank' style='color:#0F766E;font-weight:600;text-decoration:none'>GitHub deposu ↗</a>" if C.GITHUB_URL else "")
+            + (f" · <a href='https://doi.org/{C.ZENODO_DOI}' target='_blank' style='color:#0F766E;font-weight:600;text-decoration:none'>Zenodo DOI ↗</a>" if C.ZENODO_DOI else "")
             + "</div>",
             unsafe_allow_html=True,
         )
