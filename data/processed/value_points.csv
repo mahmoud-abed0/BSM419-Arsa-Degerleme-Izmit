@@ -1,0 +1,307 @@
+﻿point_id,ilan_tarihi,ilce,mahalle,imar_durumu,imar_grup,m2,fiyat_tl,unit_tl_m2,emsal,gabari,tapu_durumu,tapu_grup,konum_dogrulugu,latitude,longitude
+P0001,2026-11-25,İzmit,Akmeşe Cumhuriyet Mh.,Tarla,Tarım,5369.0,9900000.0,1843.9187930713354,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.866759571730945,30.19910529255867
+P0002,2026-12-05,İzmit,Sanayi Mah.,Ticari,Ticari,496.0,18000000.0,36290.32258064516,1.5,11.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.742031820593944,29.952143816152805
+P0003,2026-12-06,İzmit,Kulfallı Mh.,Konut,Konut,1846.0,8500000.0,4604.5503791982665,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.79089297160208,29.89134533765821
+P0004,2026-12-09,İzmit,Kadıköy Mh.,Ticari,Ticari,436.0,18000000.0,41284.40366972477,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.77085920757808,29.94998982263721
+P0005,2026-12-10,İzmit,Topçular Mh.,Konut,Konut,222.0,5800000.0,26126.126126126128,1.2,9.5,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.77241391665945,29.936266472013287
+P0006,2026-12-10,İzmit,Süverler Mh.,Tarla,Tarım,12439.0,11850000.0,952.6489267626015,0.05,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.90756225284764,29.95323808294974
+P0007,2026-12-15,İzmit,Süverler Mh.,Konut,Konut,700.0,3000000.0,4285.714285714285,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.905289011320406,29.947976432740685
+P0008,2026-12-15,İzmit,Yenice Mh.,Arazi,Diğer,500.0,625000.0,1250.0,,,Kooperatif Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.87941618566046,30.2481846883893
+P0009,2026-12-15,İzmit,Cedit Mah.,Villa,Konut,2025.0,24500000.0,12098.765432098766,0.6,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.77308709524131,29.934168262745516
+P0010,2026-12-15,İzmit,Kulmahmut Mh.,Tarla,Tarım,1082.0,665000.0,614.6025878003696,0.05,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.90380670588,29.98546741747456
+P0011,2026-12-15,İzmit,Sarışeyh Mh.,Konut,Konut,3014.0,4400000.0,1459.85401459854,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.91985545,30.0312465
+P0012,2026-12-15,İzmit,Kulmahmut Mh.,Tarla,Tarım,1278.0,2650000.0,2073.5524256651015,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.9048027994237,29.97271381911744
+P0013,2026-12-15,İzmit,Kaynarca Mh.,Tarla,Tarım,11055.0,6500000.0,587.9692446856626,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.88570896833232,29.95675339547427
+P0014,2026-12-15,İzmit,Kozluk Mah.,Ticari,Ticari,143.0,7990000.0,55874.12587412587,3.0,15.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.76452061704974,29.91865499651558
+P0015,2026-12-15,İzmit,Kaynarca Mh.,Konut,Konut,1079.0,2550000.0,2363.2993512511584,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.887825507037284,29.979342696452992
+P0016,2026-12-15,İzmit,Ambarcı Mh.,Tarla,Tarım,3981.0,2350000.0,590.3039437327304,0.05,3.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.8909863654375,30.186679959297184
+P0017,2026-12-15,İzmit,Orhaniye Mh.,Tarla,Tarım,1553.0,1599000.0,1029.6200901481004,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.845401192410286,30.059026879583158
+P0018,2026-12-15,İzmit,Sarışeyh Mh.,Konut,Konut,700.0,1525000.0,2178.5714285714284,0.4,6.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.92151443707362,30.039068661301993
+P0019,2026-12-15,İzmit,Kaynarca Mh.,Tarla,Tarım,4434.0,3796000.0,856.1118628777627,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.88953345711862,29.930628058946525
+P0020,2026-12-15,İzmit,Çayırköy Mh.,Konut,Konut,575.0,8250000.0,14347.826086956522,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.808504405309044,30.002874530701433
+P0021,2026-12-15,İzmit,Doğan Mh.,Konut,Konut,342.0,8300000.0,24269.005847953216,0.5,6.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.76871990404438,29.875397211819347
+P0022,2026-12-15,İzmit,Gülbahçe Kadriye Mh.,Tarla,Tarım,7556.0,9500000.0,1257.2789835892006,0.05,3.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.877259114879344,30.128122269838027
+P0023,2026-12-15,İzmit,Çayırköy Mh.,Konut,Konut,1518.0,3450000.0,2272.7272727272725,,,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.80629427758941,30.006296090243136
+P0024,2026-12-15,İzmit,Eseler Mh.,Konut,Konut,600.0,2300000.0,3833.3333333333335,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.7968880675519,30.058821067214016
+P0025,2026-12-15,İzmit,Kabaoğlu Mh.,Villa,Konut,608.0,14500000.0,23848.684210526317,0.25,6.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.78736520272054,29.922211983913563
+P0026,2026-12-15,İzmit,M. Alipaşa Mh.,Konut,Konut,512.0,20000000.0,39062.5,,,Tapu Kaydı Yok,Diğer,Kesin (ilan haritası),40.769853616166756,29.954740318739244
+P0027,2026-12-15,İzmit,Tüysüzler Mh.,Konut,Konut,360.0,6200000.0,17222.222222222223,0.5,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.78255496385306,29.914467096283786
+P0028,2026-12-15,İzmit,Düğmeciler Mh.,Tarla,Tarım,6001.0,6600000.0,1099.8166972171305,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.9199828588244,30.209880055732008
+P0029,2026-12-15,İzmit,Yassıbağ Mh.,Konut,Konut,666.0,4700000.0,7057.057057057057,0.4,6.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.8383996043882,30.03939301619078
+P0030,2026-12-15,İzmit,Kabaoğlu Mh.,Villa,Konut,1276.0,16850000.0,13205.329153605016,0.4,6.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.81922945254439,29.92964923755966
+P0031,2026-12-16,İzmit,Kadıköy Mh.,Ticari + Konut,Ticari,235.0,8990000.0,38255.31914893617,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.76679593580037,29.942901448063186
+P0032,2026-12-16,İzmit,Serdar Mah.,Belirtilmemiş,Diğer,7300.0,150000000.0,20547.945205479453,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.76651587605809,29.890656695741836
+P0033,2026-12-16,İzmit,Çağırgan Mh.,Belirtilmemiş,Diğer,1445.0,4850000.0,3356.401384083045,,,,Diğer,Kesin (ilan haritası),40.915963863474076,29.951473322039934
+P0034,2026-12-16,İzmit,Yenice Mh.,Tarla,Tarım,16532.0,25000000.0,1512.2187273167192,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.88199001719098,30.234307993948537
+P0035,2026-12-16,İzmit,Akmeşe Atatürk Mh.,Tarla,Tarım,21845.0,46000000.0,2105.745021744106,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.83951765042173,30.204756987159346
+P0036,2026-12-16,İzmit,Nebihoca Mh.,Belirtilmemiş,Diğer,1694.0,3950000.0,2331.759149940968,,,,Diğer,Kesin (ilan haritası),40.87868678799168,30.02034786938446
+P0037,2026-12-16,İzmit,Nebihoca Mh.,Tarla,Tarım,2800.0,1290000.0,460.7142857142857,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.892013872745096,30.01763033925843
+P0038,2026-12-16,İzmit,Çağırgan Mh.,Belirtilmemiş,Diğer,6768.0,11350000.0,1677.0094562647755,,,,Diğer,Kesin (ilan haritası),40.91367882935705,29.956337322633708
+P0039,2026-12-16,İzmit,Şahinler Mh.,Arazi,Diğer,4226.0,5988000.0,1416.9427354472314,0.05,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.94564194231651,30.015969425439835
+P0040,2026-12-16,İzmit,Akmeşe Cumhuriyet Mh.,Tarla,Tarım,13589.0,15000000.0,1103.8339833689013,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.85523165787965,30.196491409793236
+P0041,2026-12-16,İzmit,Biberoğlu Mh.,Tarla,Tarım,9014.0,5750000.0,637.8966052806745,,,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.804101465545365,30.08559762698363
+P0042,2026-12-16,İzmit,Sanayi Mah.,Ticari,Ticari,1500.0,32000000.0,21333.333333333332,1.5,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.72600420279948,29.944478398365888
+P0043,2026-12-16,İzmit,Yenice Mh.,Tarla,Tarım,3086.0,4500000.0,1458.198314970836,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.86973035613416,30.260677123977874
+P0044,2026-12-16,İzmit,Nebihoca Mh.,Tarla,Tarım,9437.0,6900000.0,731.1645650100668,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.88541877862119,30.038653819151506
+P0045,2026-12-16,İzmit,Biberoğlu Mh.,Tarla,Tarım,18325.0,11500000.0,627.5579809004092,,,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.808746360729465,30.087659375622444
+P0046,2026-12-16,İzmit,Alikahya Atatürk Mh.,Konut,Konut,326.0,5700000.0,17484.662576687115,1.05,6.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.773911098082074,30.01277923764506
+P0047,2026-12-16,İzmit,Sarışeyh Mh.,Tarla,Tarım,3606.0,7000000.0,1941.2090959511925,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.89878890149227,30.047329953384256
+P0048,2026-12-16,İzmit,Bağlıca Mh.,Tarla,Tarım,1223.0,1350000.0,1103.8430089942763,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.91074010518903,30.207012231674003
+P0049,2026-12-16,İzmit,Sarışeyh Mh.,Konut,Konut,1222.0,1575000.0,1288.8707037643208,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.90037414814088,30.054241865873337
+P0050,2026-12-16,İzmit,Böğürgen Mh.,Tarla,Tarım,3023.0,4850000.0,1604.366523321204,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.89527213638006,30.013841763138775
+P0051,2026-12-16,İzmit,Orhaniye Mh.,Bağ & Bahçe,Tarım,1811.0,3350000.0,1849.806736609608,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.84754353259374,30.076505305501712
+P0052,2026-12-16,İzmit,Alikahya Fatih Mah.,Konut,Konut,391.0,8800000.0,22506.393861892582,0.35,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.7807928519573,30.001525738930447
+P0053,2026-12-16,İzmit,Sapakpınar Mh.,Tarla,Tarım,23554.0,70000000.0,2971.89437038295,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.824533359681105,30.17981660936975
+P0054,2026-12-16,İzmit,Böğürgen Mh.,Tarla,Tarım,3066.0,6250000.0,2038.4866275277234,0.05,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.902227058442925,30.01127805427549
+P0055,2026-12-16,İzmit,Yeni Mah.,Konut,Konut,275.0,3450000.0,12545.454545454546,0.4,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.768361696210334,29.883062875019476
+P0056,2026-12-16,İzmit,Bağlıca Mh.,Konut,Konut,503.0,2640000.0,5248.5089463220675,0.4,6.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.912518827494665,30.188196852497146
+P0057,2026-12-16,İzmit,Karaabdülbaki Mh.,Tarla,Tarım,3439.0,3000000.0,872.3466123873219,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.799114743346074,30.160808066345616
+P0058,2026-12-16,İzmit,Bağlıca Mh.,Tarla,Tarım,5107.0,2900000.0,567.8480516937536,0.05,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.9244240638041,30.183525982007428
+P0059,2026-12-16,İzmit,Alikahya Atatürk Mh.,Konut,Konut,343.0,6950000.0,20262.390670553938,,9.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.779698226139914,30.010884535109394
+P0060,2026-12-16,İzmit,Sapakpınar Mh.,Tarla,Tarım,6513.0,20000000.0,3070.7815138952865,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.82370529608053,30.179826824297454
+P0061,2026-12-16,İzmit,Sepetçi Mh.,A-Lejantlı,Diğer,1956.0,39900000.0,20398.77300613497,0.5,15.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.8129868068908,29.980267687339577
+P0062,2026-12-16,İzmit,Kabaoğlu Mh.,Villa,Konut,1200.0,12500000.0,10416.666666666666,0.4,6.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.81245850790217,29.92957815527916
+P0063,2026-12-16,İzmit,Balören Mh.,Konut,Konut,5578.0,5000000.0,896.3786303334529,0.35,6.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.83808710121881,30.1142188872024
+P0064,2026-12-16,İzmit,Kabaoğlu Mh.,Villa,Konut,500.0,7200000.0,14400.0,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.79258656844871,29.921045395181636
+P0065,2026-12-16,İzmit,Gökçeören Mh.,Tarla,Tarım,4815.0,7950000.0,1651.0903426791276,0.3,6.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.869251216814895,29.989117687103043
+P0066,2026-12-16,İzmit,Tüysüzler Mh.,Konut,Konut,418.0,6175000.0,14772.727272727272,0.5,8.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.78145895221611,29.919735127892462
+P0067,2026-12-16,İzmit,Tüysüzler Mh.,Konut,Konut,346.0,3880000.0,11213.872832369942,0.5,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.779749402207486,29.919923701080346
+P0068,2026-12-16,İzmit,Düğmeciler Mh.,Tarla,Tarım,1050.0,506000.0,481.9047619047619,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.914617250704566,30.22043757140636
+P0069,2026-12-16,İzmit,Bulduk Mh.,Tarla,Tarım,33510.0,49500000.0,1477.170993733214,0.05,4.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.95343888037884,29.954541711616425
+P0070,2026-12-16,İzmit,Gökçeören Mh.,Tarla,Tarım,6048.0,4950000.0,818.452380952381,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.87387070871983,30.00058846831622
+P0071,2026-12-16,İzmit,Gülbahçe Kadriye Mh.,Tarla,Tarım,2802.0,2225000.0,794.0756602426839,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.86810628986807,30.11695442947163
+P0072,2026-12-16,İzmit,Gedikli Mh.,Tarla,Tarım,10225.0,12000000.0,1173.5941320293398,,,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.80431057941147,30.111816008537282
+P0073,2026-12-16,İzmit,Gündoğdu Mh.,Konut,Konut,521.0,9990000.0,19174.664107485605,0.35,7.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.79487066746909,29.957508419940318
+P0074,2026-12-16,İzmit,Yassıbağ Mh.,Toplu Konut,Konut,973.0,13350000.0,13720.452209660843,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.81844171659689,30.006971068694906
+P0075,2026-12-17,İzmit,Kısalar Mh.,Belirtilmemiş,Diğer,561.0,1800000.0,3208.5561497326203,,,,Diğer,Kesin (ilan haritası),40.88371867682926,30.073455106899573
+P0076,2026-12-17,İzmit,Süverler Mh.,Tarla + Bağ,Tarım,1554.0,3500000.0,2252.252252252252,0.05,3.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.90390306049699,29.95026183756
+P0077,2026-12-17,İzmit,Nebihoca Mh.,Tarla,Tarım,1327.0,1195000.0,900.5275056518462,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.88283279333098,30.02110691975933
+P0078,2026-12-17,İzmit,Çağırgan Mh.,Tarla,Tarım,7100.0,6500000.0,915.4929577464789,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.93403015982163,29.95287884026766
+P0079,2026-12-17,İzmit,Yenice Mh.,Tarla,Tarım,2943.0,1350000.0,458.7155963302752,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.88524623137661,30.247795750326624
+P0080,2026-12-17,İzmit,Süverler Mh.,Konut,Konut,6417.0,7860000.0,1224.871435250117,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.91469681209039,29.94663873023788
+P0081,2026-12-17,İzmit,Zeytinburnu Mh.,Tarla,Tarım,5304.0,2600000.0,490.19607843137254,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.811640935027,30.147367467346847
+P0082,2026-12-17,İzmit,Şahinler Mh.,Konut,Konut,883.0,2349000.0,2660.2491506228766,0.4,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.94060395386091,30.015795752406124
+P0083,2026-12-17,İzmit,Nebihoca Mh.,Tarla,Tarım,901.0,2795000.0,3102.1087680355163,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.89619286927031,30.02333275973797
+P0084,2026-12-17,İzmit,Akmeşe Atatürk Mh.,Tarla,Tarım,2174.0,4250000.0,1954.921803127875,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.84596617549116,30.211715117894247
+P0085,2026-12-17,İzmit,Süverler Mh.,Tarla,Tarım,3551.0,4950000.0,1393.9735285834977,0.05,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.91568107820818,29.94918451583053
+P0086,2026-12-17,İzmit,Şahinler Mh.,Tarla + Bağ,Tarım,1000.0,1050000.0,1050.0,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.9131355,30.0135277
+P0087,2026-12-17,İzmit,Sanayi Mah.,Ticari,Ticari,153.0,5099999.0,33333.32679738562,0.4,,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.75641418653953,29.9578834688586
+P0088,2026-12-17,İzmit,Çağırgan Mh.,Konut,Konut,6425.0,14400000.0,2241.2451361867707,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.932765778627505,29.93686030588848
+P0089,2026-12-17,İzmit,Yeşilova Mh.,Ticari,Ticari,1798.0,65000000.0,36151.279199110126,1.8,18.5,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.7997504504654,29.98834798588892
+P0090,2026-12-17,İzmit,Çağırgan Mh.,Konut,Konut,4228.0,6900000.0,1631.9772942289499,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.92804745662385,29.958843571301948
+P0091,2026-12-17,İzmit,Şahinler Mh.,Konut,Konut,11678.0,14500000.0,1241.6509676314438,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.9332555128024,30.00574017365965
+P0092,2026-12-17,İzmit,Şahinler Mh.,Konut,Konut,3300.0,8200000.0,2484.848484848485,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.933319291584795,30.011803564244868
+P0093,2026-12-17,İzmit,Şahinler Mh.,Tarla,Tarım,1381.0,1390000.0,1006.5170166545981,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.91957423026297,30.0103877821191
+P0094,2026-12-17,İzmit,Süverler Mh.,Tarla,Tarım,1020.0,1425000.0,1397.0588235294117,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.91487213400677,29.939894936978817
+P0095,2026-12-17,İzmit,Süleymaniye Mh.,Tarla,Tarım,4073.0,1350000.0,331.45101890498404,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.80921544284998,30.180377518371557
+P0096,2026-12-17,İzmit,Alikahya Atatürk Mh.,Ticari + Konut,Ticari,317.0,9500000.0,29968.45425867508,1.05,18.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.77296836756921,30.013973054544046
+P0097,2026-12-17,İzmit,Karaabdülbaki Mh.,Tarla,Tarım,4350.0,5850000.0,1344.8275862068965,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.80456574141554,30.15965339453845
+P0098,2026-12-17,İzmit,Sarışeyh Mh.,Tarla,Tarım,6247.0,13500000.0,2161.0372979029935,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.92441764212339,30.038233101367947
+P0099,2026-12-17,İzmit,Bayraktar Mh.,Konut,Konut,1902.0,2500000.0,1314.4058885383806,0.3,6.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.784940087064655,30.092712780206792
+P0100,2026-12-17,İzmit,Karaabdülbaki Mh.,Tarla,Tarım,14743.0,19900000.0,1349.7931221596689,,,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.79993547943249,30.16280335982218
+P0101,2026-12-17,İzmit,Kozluk Mah.,Konut,Konut,151.0,3750000.0,24834.437086092716,0.4,9.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.76688150599324,29.915276539648037
+P0102,2026-12-17,İzmit,Sarışeyh Mh.,Tarla,Tarım,8037.0,6850000.0,852.3080751524201,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.889874352414814,30.05315878564635
+P0103,2026-12-17,İzmit,Orhaniye Mh.,Bağ & Bahçe,Tarım,4600.0,5750000.0,1250.0,0.05,3.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.847967877086916,30.07962599866056
+P0104,2026-12-17,İzmit,Kaynarca Mh.,Konut,Konut,1000.0,1550000.0,1550.0,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.89502096275349,29.935483671047358
+P0105,2026-12-17,İzmit,Orhaniye Mh.,Bağ & Bahçe,Tarım,4198.0,4850000.0,1155.3120533587423,0.05,3.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.84742588748689,30.076575419640836
+P0106,2026-12-17,İzmit,Kaynarca Mh.,Tarla,Tarım,700.0,555000.0,792.8571428571429,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.878738722459865,29.96080294719293
+P0107,2026-12-17,İzmit,Böğürgen Mh.,Tarla,Tarım,11900.0,12000000.0,1008.4033613445379,0.5,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.89560261046527,30.010487493036017
+P0108,2026-12-17,İzmit,Kaynarca Mh.,Tarla,Tarım,2798.0,2450000.0,875.625446747677,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.892144234838575,29.95168145493841
+P0109,2026-12-17,İzmit,Böğürgen Mh.,Tarla,Tarım,8446.0,5400000.0,639.355908122188,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.90478618955212,30.015090037123468
+P0110,2026-12-17,İzmit,Kaynarca Mh.,Konut,Konut,3918.0,4900000.0,1250.6380806533946,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.88763215492116,29.981608831370007
+P0111,2026-12-17,İzmit,Sarışeyh Mh.,Bağ & Bahçe,Tarım,25040.0,31250000.0,1248.003194888179,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.92093864190987,30.03167939880375
+P0112,2026-12-17,İzmit,Bağlıca Mh.,Bağ & Bahçe,Tarım,6000.0,5900000.0,983.3333333333334,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.92702575093315,30.18191389718181
+P0113,2026-12-17,İzmit,Emirhan Mh.,Bağ & Bahçe,Tarım,6500.0,9750000.0,1500.0,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.808972868716594,30.06515332695905
+P0114,2026-12-17,İzmit,Kulmahmut Mh.,Konut,Konut,3140.0,3900000.0,1242.0382165605095,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.90994832716928,29.982090797122076
+P0115,2026-12-17,İzmit,Ortaburun Mh.,Tarla,Tarım,4387.0,3150000.0,718.0305447914292,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.789371732457276,30.211181601819458
+P0116,2026-12-17,İzmit,Bağlıca Mh.,Konut,Konut,317.0,870000.0,2744.4794952681386,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.91366828847628,30.190316855991618
+P0117,2026-12-17,İzmit,Hakaniye Mh.,Konut,Konut,2386.0,6500000.0,2724.224643755239,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.89706721151465,29.97749481350183
+P0118,2026-12-17,İzmit,Ambarcı Mh.,Konut,Konut,1462.0,14000000.0,9575.92339261286,0.4,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.887037035348165,30.195494934397356
+P0119,2026-12-17,İzmit,Bulduk Mh.,Tarla,Tarım,9023.0,15500000.0,1717.8322065831762,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.950661671755604,29.942718320308227
+P0120,2026-12-17,İzmit,Sepetçi Mh.,Tarla,Tarım,4880.0,13500000.0,2766.3934426229507,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.824325402423504,29.990872145491807
+P0121,2026-12-17,İzmit,Karadenizliler Mah.,Arazi,Diğer,252.0,2200000.0,8730.15873015873,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.78820806743615,29.99445006251335
+P0122,2026-12-17,İzmit,Kabaoğlu Mh.,Konut,Konut,556.0,7200000.0,12949.640287769784,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.797321976948304,29.92143631091869
+P0123,2026-12-17,İzmit,Erenler Mah.,Konut,Konut,188.0,3100000.0,16489.36170212766,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.77054828969611,29.942683725052127
+P0124,2026-12-17,İzmit,Kabaoğlu Mh.,Villa,Konut,564.0,14000000.0,24822.695035460994,0.25,6.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.789620722782104,29.926221297390498
+P0125,2026-12-17,İzmit,Kabaoğlu Mh.,Konut,Konut,800.0,9750000.0,12187.5,0.4,9.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.797734109042494,29.932996417800876
+P0126,2026-12-17,İzmit,Kabaoğlu Mh.,Villa,Konut,929.0,11250000.0,12109.795479009688,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.795027691784064,29.917891932204043
+P0127,2026-12-17,İzmit,Gökçeören Mh.,Tarla,Tarım,17066.0,17000000.0,996.1326614320872,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.87818360107745,29.992876478326103
+P0128,2026-12-17,İzmit,Kabaoğlu Mh.,Villa,Konut,2259.0,23350000.0,10336.43204957946,0.4,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.79813106308388,29.923567262292725
+P0129,2026-12-17,İzmit,Eseler Mh.,Konut,Konut,2176.0,12950000.0,5951.286764705882,0.4,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.7942420009394,30.06666647091678
+P0130,2026-12-17,İzmit,Bulduk Mh.,Villa,Konut,4040.0,5350000.0,1324.2574257425742,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.95815863796447,29.934227519516167
+P0131,2026-12-17,İzmit,Tüysüzler Mh.,Konut,Konut,431.0,9000000.0,20881.670533642693,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.78238217167325,29.91489636832924
+P0132,2026-12-17,İzmit,Düğmeciler Mh.,Tarla,Tarım,4553.0,7000000.0,1537.4478365912585,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.90665162595481,30.21824890262427
+P0133,2026-12-18,İzmit,Akmeşe Atatürk Mh.,Tarla,Tarım,8243.0,31000000.0,3760.7667111488536,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.84626209181804,30.18899268695832
+P0134,2026-12-18,İzmit,Kulfallı Mh.,Konut,Konut,31.0,125000.0,4032.2580645161293,,,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.795301464406606,29.890107331829626
+P0135,2026-12-18,İzmit,Süverler Mh.,Konut,Konut,1215.0,2450000.0,2016.4609053497943,0.4,6.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.904443857822095,29.950319193853215
+P0136,2026-12-18,İzmit,Süverler Mh.,Tarla,Tarım,3620.0,3950000.0,1091.1602209944751,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.917050699944376,29.943871742410018
+P0137,2026-12-18,İzmit,Yenice Mh.,Tarla,Tarım,7967.0,26500000.0,3326.2206602234214,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.879685377322815,30.254853028242948
+P0138,2026-12-18,İzmit,Şahinler Mh.,Belirtilmemiş,Diğer,1499.0,1750000.0,1167.4449633088725,,,,Diğer,Kesin (ilan haritası),40.92273477575662,29.99510418623686
+P0139,2026-12-18,İzmit,Zeytinburnu Mh.,Tarla,Tarım,6124.0,1615000.0,263.7165251469628,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.80974719021742,30.140282381507284
+P0140,2026-12-18,İzmit,Serdar Mah.,Konut,Konut,1241.0,18600000.0,14987.912973408542,0.9,9.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.76963778341387,29.89678751913008
+P0141,2026-12-18,İzmit,Çağırgan Mh.,Tarla,Tarım,72000.0,66000000.0,916.6666666666666,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.913991439621206,29.97497253119945
+P0142,2026-12-18,İzmit,Çağırgan Mh.,Tarla,Tarım,9274.0,8200000.0,884.1923657537201,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.91472311088016,29.957144123408177
+P0143,2026-12-18,İzmit,Bekirdere Mah.,Konut,Konut,190.0,2050000.0,10789.473684210527,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.773883630243674,29.956463241472903
+P0144,2026-12-18,İzmit,Biberoğlu Mh.,Tarla,Tarım,21507.0,15055000.0,700.0046496489515,,,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.80827835837856,30.092670075845067
+P0145,2026-12-18,İzmit,Şahinler Mh.,Tarla,Tarım,5253.0,5450000.0,1037.5023795926138,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.92318294239648,30.004907694785967
+P0146,2026-12-18,İzmit,Şahinler Mh.,Tarla,Tarım,7957.0,8590000.0,1079.5525951991956,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.92637548549121,30.006675661936413
+P0147,2026-12-18,İzmit,Biberoğlu Mh.,Tarla,Tarım,24576.0,17205000.0,700.0732421875,,,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.80826211705083,30.09331380600864
+P0148,2026-12-18,İzmit,Sarışeyh Mh.,Konut,Konut,1294.0,1750000.0,1352.3956723338486,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.89943077044921,30.052529348449227
+P0149,2026-12-18,İzmit,Sarışeyh Mh.,Konut,Konut,3585.0,3550000.0,990.2370990237099,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.942222,30.0544819
+P0150,2026-12-18,İzmit,Ambarcı Mh.,Tarla,Tarım,2217.0,1450000.0,654.0369869192602,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.87313636364188,30.198036624552365
+P0151,2026-12-18,İzmit,Tavşantepe Mh.,Konut,Konut,265.0,4000000.0,15094.33962264151,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.77696841288264,29.959801277788802
+P0152,2026-12-18,İzmit,Emirhan Mh.,Tarla,Tarım,6385.0,18000000.0,2819.1072826938134,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.8049419610004,30.05619965699512
+P0153,2026-12-18,İzmit,Bağlıca Mh.,Bağ & Bahçe,Tarım,1248.0,5000000.0,4006.4102564102564,,,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.91203238460488,30.20281244069338
+P0154,2026-12-18,İzmit,Sapakpınar Mh.,Tarla,Tarım,2650.0,1550000.0,584.9056603773585,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.81165525202467,30.150985679577715
+P0155,2026-12-18,İzmit,Yenişehir Mh.,Ticari,Ticari,154.0,13900000.0,90259.74025974025,,,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.77156885568002,29.96807566074723
+P0156,2026-12-18,İzmit,Bağlıca Mh.,Tarla,Tarım,2097.0,985000.0,469.7186456843109,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.904695674221735,30.187977640058108
+P0157,2026-12-18,İzmit,Emirhan Mh.,Tarla,Tarım,6846.0,4500000.0,657.3181419807187,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.828999768408394,30.051358484238122
+P0158,2026-12-18,İzmit,Bayraktar Mh.,Konut,Konut,700.0,3750000.0,5357.142857142857,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.78645191935599,30.09233796994908
+P0159,2026-12-18,İzmit,Ambarcı Mh.,Tarla,Tarım,10911.0,40000000.0,3666.025112272019,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.88008823394139,30.203059476281123
+P0160,2026-12-18,İzmit,Kaynarca Mh.,Tarla,Tarım,604.0,880000.0,1456.953642384106,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.88456834154577,29.938030131161213
+P0161,2026-12-18,İzmit,Bağlıca Mh.,Tarla,Tarım,4033.0,3650000.0,905.0334738408133,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.91760034500978,30.200326625758205
+P0162,2026-12-18,İzmit,Ambarcı Mh.,Tarla,Tarım,2159.0,3250000.0,1505.326540064845,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.868667231399144,30.206207782030102
+P0163,2026-12-18,İzmit,Çubukluosmaniye Mh.,Konut,Konut,1324.0,9750000.0,7364.04833836858,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.86522062743487,30.04887853017218
+P0164,2026-12-18,İzmit,Bulduk Mh.,Tarla,Tarım,2712.0,1980000.0,730.0884955752213,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.95882802103069,29.946036554364394
+P0165,2026-12-18,İzmit,Gökçeören Mh.,Tarla,Tarım,3361.0,1550000.0,461.1722701576912,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.847250971895875,29.94573637988524
+P0166,2026-12-18,İzmit,Bulduk Mh.,Tarla,Tarım,1350.0,530000.0,392.5925925925926,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.964441773843895,29.945067935405273
+P0167,2026-12-18,İzmit,Tüysüzler Mh.,Villa,Konut,357.0,4800000.0,13445.378151260504,0.5,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.782190066193166,29.915624219891992
+P0168,2026-12-18,İzmit,Yassıbağ Mh.,Tarla,Tarım,4430.0,4890000.0,1103.8374717832958,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.82995974614838,30.015164518432627
+P0169,2026-12-18,İzmit,Arızlı Mh.,Konut,Konut,3624.0,45000000.0,12417.218543046358,0.4,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.79994410152851,29.90831309633375
+P0170,2026-12-18,İzmit,Mecidiye Mh.,Tarla,Tarım,8560.0,7000000.0,817.7570093457944,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.858886185461984,30.152022262413922
+P0171,2026-12-18,İzmit,Bulduk Mh.,Tarla,Tarım,987.0,2100000.0,2127.659574468085,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.956860994421284,29.930998384952545
+P0172,2026-12-18,İzmit,Çayırköy Mh.,Tarla,Tarım,8237.0,44000000.0,5341.7506373679735,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.818938579664795,29.998225942254066
+P0173,2026-12-18,İzmit,Bulduk Mh.,Tarla,Tarım,2330.0,2590000.0,1111.587982832618,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.96196129132152,29.95039477944374
+P0174,2026-12-18,İzmit,Bulduk Mh.,Tarla,Tarım,3521.0,1000000.0,284.0102243680773,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.965454081268064,29.94681477159481
+P0175,2026-12-18,İzmit,Gökçeören Mh.,Arazi,Diğer,443.0,240000.0,541.7607223476298,,,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.86959264946969,29.973925142711582
+P0176,2026-12-19,İzmit,Süverler Mh.,Tarla,Tarım,6478.0,5450000.0,841.3090460018524,0.05,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.90348598281261,29.94806457141113
+P0177,2026-12-19,İzmit,Arpalıkihsaniye Mh.,Konut,Konut,4004.0,7250000.0,1810.6893106893108,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.86264645508296,30.09865739756803
+P0178,2026-12-19,İzmit,Akpınar Mh.,Konut,Konut,2760.0,16000000.0,5797.101449275362,0.4,9.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.789136231568605,29.88367624869053
+P0179,2026-12-19,İzmit,Şahinler Mh.,Tarla,Tarım,1104.0,3200000.0,2898.550724637681,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.933250152820385,30.006468477948207
+P0180,2026-12-19,İzmit,Zeytinburnu Mh.,Tarla,Tarım,4519.0,2200000.0,486.8333702146493,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.84661047417529,30.19715365890946
+P0181,2026-12-19,İzmit,Akmeşe Atatürk Mh.,Villa,Konut,474.0,4350000.0,9177.215189873417,,,Müstakil Tapulu,Müstakil,Yaklaşık (mahalle merkezi),40.843295,30.210342
+P0182,2026-12-19,İzmit,Sanayi Mah.,Ticari,Ticari,1500.0,44999000.0,29999.333333333332,1.5,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.741407672871,29.953331855596307
+P0183,2026-12-19,İzmit,Süverler Mh.,Tarla,Tarım,1552.0,3700000.0,2384.020618556701,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.90614813279852,29.939005095632083
+P0184,2026-12-19,İzmit,Sanayi Mah.,Ticari,Ticari,1500.0,40000000.0,26666.666666666668,1.5,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.723739349664065,29.943347207207744
+P0185,2026-12-19,İzmit,Kulfallı Mh.,Tarla,Tarım,4647.0,8675000.0,1866.7957822250914,0.05,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.788616030873726,29.892344844301537
+P0186,2026-12-19,İzmit,Şahinler Mh.,Tarla,Tarım,2325.0,4200000.0,1806.4516129032259,0.1,6.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.9206617103624,30.01547435649651
+P0187,2026-12-19,İzmit,Kulfallı Mh.,Tarla,Tarım,4790.0,13500000.0,2818.3716075156576,0.05,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.79189687615482,29.895860441029072
+P0188,2026-12-19,İzmit,Süverler Mh.,Tarla,Tarım,3537.0,3500000.0,989.5391574780888,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.90806367608651,29.952389337122444
+P0189,2026-12-19,İzmit,Şahinler Mh.,Tarla,Tarım,1728.0,4300000.0,2488.425925925926,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.945297590612775,30.010952957849245
+P0190,2026-12-19,İzmit,Şahinler Mh.,Tarla,Tarım,1748.0,1700000.0,972.5400457665904,0.05,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.924045797667326,29.993332479425955
+P0191,2026-12-19,İzmit,Zeytinburnu Mh.,Tarla,Tarım,8840.0,6200000.0,701.3574660633484,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.82152537452546,30.138626532868184
+P0192,2026-12-19,İzmit,Biberoğlu Mh.,Tarla,Tarım,41109.0,87500000.0,2128.4876790970347,0.3,6.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.81085819390345,30.084422750443654
+P0193,2026-12-19,İzmit,Sanayi Mah.,Sanayi,Sanayi,2360.0,61300000.0,25974.57627118644,1.5,18.5,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.73945247190488,29.945653681390187
+P0194,2026-12-19,İzmit,Kısalar Mh.,Tarla,Tarım,1280.0,1250000.0,976.5625,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.885972541207465,30.06968883634567
+P0195,2026-12-19,İzmit,Durhasan Mh.,Sanayi,Sanayi,4396.0,35900000.0,8166.515013648772,0.8,9.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.80483169264843,30.03082570060462
+P0196,2026-12-19,İzmit,Akmeşe Atatürk Mh.,Tarla,Tarım,17540.0,22500000.0,1282.782212086659,0.05,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.84438244252872,30.2268917796507
+P0197,2026-12-19,İzmit,Nebihoca Mh.,Konut,Konut,79.0,500000.0,6329.113924050633,,,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.8813135945174,30.01904089003801
+P0198,2026-12-19,İzmit,Süverler Mh.,Tarla + Bağ,Tarım,4612.0,2800000.0,607.1118820468344,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.90305421105638,29.95422793344524
+P0199,2026-12-19,İzmit,Süverler Mh.,Tarla,Tarım,2937.0,7750000.0,2638.747020769493,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.91579816795199,29.929885268211365
+P0200,2026-12-19,İzmit,Kulmahmut Mh.,Konut,Konut,610.0,3750000.0,6147.540983606557,0.4,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.911567,29.979678
+P0201,2026-12-19,İzmit,Kurtdere Mh.,Tarla,Tarım,3840.0,2050000.0,533.8541666666666,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.790062,30.182145
+P0202,2026-12-19,İzmit,Sarışeyh Mh.,Tarla,Tarım,2434.0,2350000.0,965.4889071487264,0.05,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.923658,30.0370541
+P0203,2026-12-19,İzmit,Sarışeyh Mh.,Bağ & Bahçe,Tarım,1983.0,1750000.0,882.5012607160868,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.89765327075224,30.05507242863646
+P0204,2026-12-19,İzmit,Kocatepe Mah.,Konut,Konut,484.0,12000000.0,24793.388429752067,0.35,9.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.77138971864514,29.864451051381923
+P0205,2026-12-19,İzmit,Tavşantepe Mh.,Konut,Konut,337.0,7500000.0,22255.19287833828,0.4,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.77880011675287,29.959822101505296
+P0206,2026-12-19,İzmit,Kulmahmut Mh.,Tarla,Tarım,5266.0,7950000.0,1509.684770224079,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.90090468853614,29.973965614434807
+P0207,2026-12-19,İzmit,Sapakpınar Mh.,Konut,Konut,601.0,5175000.0,8610.648918469218,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.81737897215521,30.174592654167174
+P0208,2026-12-19,İzmit,Böğürgen Mh.,Arazi,Diğer,22000.0,29000000.0,1318.1818181818182,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.89440846999268,29.996883532671372
+P0209,2026-12-19,İzmit,Kulmahmut Mh.,Tarla + Bağ,Tarım,417.0,1000000.0,2398.0815347721823,0.05,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.91136448863795,29.979612417519096
+P0210,2026-12-19,İzmit,Kaynarca Mh.,Villa,Konut,660.0,4850000.0,7348.484848484848,,,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.88620898297263,29.981452383786
+P0211,2026-12-19,İzmit,Bağlıca Mh.,Tarla,Tarım,1295.0,1300000.0,1003.8610038610038,,6.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.90990543375163,30.198020874801436
+P0212,2026-12-19,İzmit,Böğürgen Mh.,Tarla,Tarım,1319.0,2100000.0,1592.115238817286,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.898334353676944,30.008209459483624
+P0213,2026-12-19,İzmit,Sapakpınar Mh.,Tarla,Tarım,18952.0,11750000.0,619.9873364288729,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.81739972137097,30.163386230923802
+P0214,2026-12-19,İzmit,Kaynarca Mh.,Arazi,Diğer,1796.0,3000000.0,1670.378619153675,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.89106847516866,29.942667489822373
+P0215,2026-12-19,İzmit,Ambarcı Mh.,Tarla,Tarım,985.0,700000.0,710.6598984771574,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.874063291922056,30.195387168150436
+P0216,2026-12-19,İzmit,Kaynarca Mh.,Tarla,Tarım,11721.0,6950000.0,592.9528197252794,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.89540936410554,29.965252496347052
+P0217,2026-12-19,İzmit,Hakaniye Mh.,Tarla,Tarım,6014.0,7750000.0,1288.659793814433,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.894284895664164,29.982635356115292
+P0218,2026-12-19,İzmit,Bağlıca Mh.,Tarla,Tarım,2036.0,1250000.0,613.9489194499017,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.91675289695345,30.20665872268504
+P0219,2026-12-19,İzmit,Ambarcı Mh.,Tarla,Tarım,4201.0,1700000.0,404.66555582004287,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.888530253288145,30.19992492962805
+P0220,2026-12-19,İzmit,Bayraktar Mh.,Konut,Konut,3825.0,7600000.0,1986.9281045751634,0.4,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.78750512628529,30.098889692411436
+P0221,2026-12-19,İzmit,Kabaoğlu Mh.,Konut,Konut,666.0,18500000.0,27777.777777777777,0.5,6.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.80445853741303,29.936789263791034
+P0222,2026-12-19,İzmit,Bulduk Mh.,Tarla,Tarım,6488.0,4450000.0,685.8816276202219,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.95267239991924,29.95510574430227
+P0223,2026-12-19,İzmit,Balören Mh.,Tarla,Tarım,1487.0,875000.0,588.4330867518494,,,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.839274446947385,30.1195220046463
+P0224,2026-12-19,İzmit,Gündoğdu Mh.,Konut,Konut,2388.0,74250000.0,31092.9648241206,0.8,12.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.789825305964555,29.961745980842576
+P0225,2026-12-19,İzmit,Bulduk Mh.,Tarla,Tarım,766.0,2200000.0,2872.0626631853784,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.961674066513595,29.95522164444076
+P0226,2026-12-19,İzmit,Gökçeören Mh.,Tarla,Tarım,1721.0,1500000.0,871.5862870424172,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.8640156632444,29.976927259051195
+P0227,2026-12-19,İzmit,Gülbahçe Kadriye Mh.,Bağ & Bahçe,Tarım,10156.0,9000000.0,886.1756597085466,0.05,,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.8715732376152,30.130083114360378
+P0228,2026-12-19,İzmit,Yassıbağ Mh.,Tarla,Tarım,8050.0,14950000.0,1857.142857142857,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.83871437725863,30.02274584138377
+P0229,2026-12-19,İzmit,Arızlı Mh.,Tarla,Tarım,3057.0,4250000.0,1390.2518809290154,0.05,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.780691116355875,29.88540275933578
+P0230,2026-12-19,İzmit,Bulduk Mh.,Tarla,Tarım,998.0,1450000.0,1452.9058116232466,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.94848585170164,29.957238394744888
+P0231,2026-12-19,İzmit,Düğmeciler Mh.,Konut,Konut,375.0,2500000.0,6666.666666666667,0.4,9.5,Yurt Dışı Tapulu,Diğer,Kesin (ilan haritası),40.91602213700465,30.217245072126385
+P0232,2026-12-19,İzmit,Yassıbağ Mh.,Tarla,Tarım,5320.0,5850000.0,1099.624060150376,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.83217290721362,30.0299866540045
+P0233,2026-12-19,İzmit,Düğmeciler Mh.,Tarla,Tarım,1657.0,850000.0,512.9752564876283,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.91924920004415,30.217267381728593
+P0234,2026-12-19,İzmit,Eseler Mh.,Tarla,Tarım,2847.0,4350000.0,1527.9241306638567,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.78703741816354,30.05557533070237
+P0235,2026-12-19,İzmit,Kabaoğlu Mh.,Konut,Konut,390.0,5100000.0,13076.923076923076,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.81392413617784,29.928673905561414
+P0236,2026-12-19,İzmit,Tüysüzler Mh.,Villa,Konut,530.0,9500000.0,17924.528301886792,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.7846461505006,29.915588302055166
+P0237,2026-12-19,İzmit,Balören Mh.,Tarla,Tarım,1008.0,725000.0,719.2460317460317,,,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.83590809607543,30.126179479060973
+P0238,2026-12-19,İzmit,Düğmeciler Mh.,Konut,Konut,1154.0,4780000.0,4142.1143847487,0.4,7.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.916507142059885,30.22107730905058
+P0239,2026-12-19,İzmit,Yassıbağ Mh.,Tarla,Tarım,4876.0,5365000.0,1100.287120590648,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.833809713507826,30.032713228556517
+P0240,2026-12-19,İzmit,Düğmeciler Mh.,Tarla,Tarım,17001.0,9250000.0,544.0856420210575,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.90962400014924,30.218944547356053
+P0241,2026-12-19,İzmit,Arızlı Mh.,Konut,Konut,2295.0,2500000.0,1089.3246187363834,0.05,6.5,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.804881904894444,29.90659648256422
+P0242,2026-12-19,İzmit,Gökçeören Mh.,Tarla,Tarım,5957.0,12000000.0,2014.4367970454928,,,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.87147172623459,29.996931258747342
+P0243,2026-12-19,İzmit,Düğmeciler Mh.,Tarla,Tarım,2751.0,1600000.0,581.6066884769175,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.925115688589344,30.212995031482873
+P0244,2026-12-19,İzmit,Kabaoğlu Mh.,Konut,Konut,652.0,6750000.0,10352.760736196318,0.4,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.79708509304497,29.94024493754994
+P0245,2026-12-19,İzmit,Çayırköy Mh.,Ticari + Konut,Ticari,1056.0,35000000.0,33143.93939393939,0.3,12.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.80661232201957,29.99980151788709
+P0246,2026-12-19,İzmit,Gündoğdu Mh.,Konut,Konut,768.0,25000000.0,32552.083333333332,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.79277021711998,29.958247174274586
+P0247,2026-12-20,İzmit,Nebihoca Mh.,Tarla,Tarım,18082.0,32000000.0,1769.7157394093574,,,Müstakil Tapulu,Müstakil,Yaklaşık (mahalle merkezi),40.882606,30.018676
+P0248,2026-12-20,İzmit,Süverler Mh.,Tarla,Tarım,1785.0,6600000.0,3697.4789915966385,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.93542095804493,29.94438448294802
+P0249,2026-12-20,İzmit,Akmeşe Atatürk Mh.,Konut,Konut,466.0,4250000.0,9120.171673819743,,,Müstakil Tapulu,Müstakil,Yaklaşık (mahalle merkezi),40.843295,30.210342
+P0250,2026-12-20,İzmit,Akmeşe Atatürk Mh.,Tarla,Tarım,15182.0,17750000.0,1169.1476748781452,0.05,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.83527769056321,30.225004050536953
+P0251,2026-12-20,İzmit,Yenice Mh.,Tarla,Tarım,5186.0,2250000.0,433.8603933667566,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.8871533660617,30.236826442349194
+P0252,2026-12-20,İzmit,Akmeşe Atatürk Mh.,Villa,Konut,1319.0,4550000.0,3449.583017437453,0.5,7.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.87069587252676,30.18828768034747
+P0253,2026-12-20,İzmit,Akmeşe Cumhuriyet Mh.,Konut,Konut,562.0,3350000.0,5960.854092526691,0.25,6.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.86446478038728,30.173181480491305
+P0254,2026-12-20,İzmit,Alikahya Merkez Mah.,Tarla + Bağ,Tarım,500.0,1980000.0,3960.0,,,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.791770777488104,30.002127028782873
+P0255,2026-12-20,İzmit,Sanayi Mah.,Ticari,Ticari,302.0,3800000.0,12582.781456953642,1.5,9.5,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.736513221075455,29.947966769878832
+P0256,2026-12-20,İzmit,Akmeşe Cumhuriyet Mh.,Konut,Konut,834.0,7800000.0,9352.51798561151,0.8,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.86861890696131,30.184167807659428
+P0257,2026-12-20,İzmit,Arpalıkihsaniye Mh.,Konut,Konut,295.0,335000.0,1135.593220338983,0.4,3.5,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.87359535136381,30.08427690714598
+P0258,2026-12-20,İzmit,Çağırgan Mh.,Tarla,Tarım,1625.0,3900000.0,2400.0,,,,Diğer,Kesin (ilan haritası),40.93502591548691,29.946757161492442
+P0259,2026-12-20,İzmit,Akmeşe Atatürk Mh.,Tarla,Tarım,12025.0,12600000.0,1047.8170478170478,0.3,6.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.83445766936661,30.200839565643115
+P0260,2026-12-20,İzmit,Durhasan Mh.,Konut,Konut,302.0,950000.0,3145.6953642384105,0.4,9.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.80108090528634,30.04120355170621
+P0261,2026-12-20,İzmit,Durhasan Mh.,Konut,Konut,465.0,1450000.0,3118.2795698924733,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.79695828073994,30.037308237217886
+P0262,2026-12-20,İzmit,Akmeşe Atatürk Mh.,Tarla,Tarım,6066.0,9000000.0,1483.679525222552,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.84915879412454,30.19958641380072
+P0263,2026-12-20,İzmit,Serdar Mah.,Konut,Konut,298.0,3200000.0,10738.255033557047,0.8,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.77227976845388,29.899640008807182
+P0264,2026-12-20,İzmit,Yenice Mh.,Bağ & Bahçe,Tarım,1400.0,2300000.0,1642.857142857143,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.87432776879272,30.253867283463475
+P0265,2026-12-20,İzmit,Kaynarca Mh.,Tarla,Tarım,198.0,598000.0,3020.2020202020203,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.88828103,29.94146582
+P0266,2026-12-20,İzmit,Sekbanlı Mh.,Konut,Konut,971.0,7000000.0,7209.062821833161,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.81394651,29.95426252
+P0267,2026-12-20,İzmit,Ortaburun Mh.,Tarla,Tarım,3153.0,6750000.0,2140.81826831589,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.791603,30.1988071
+P0268,2026-12-20,İzmit,Bayraktar Mh.,Tarla,Tarım,3774.0,9900000.0,2623.2114467408587,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.78114297,30.09239541
+P0269,2026-12-20,İzmit,Böğürgen Mh.,Konut,Konut,184.0,2500000.0,13586.95652173913,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.89789263,30.01719721
+P0270,2026-12-20,İzmit,Ortaburun Mh.,Tarla + Bağ,Tarım,19193.0,18500000.0,963.8930860209451,0.05,7.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.7914801,30.20252752
+P0271,2026-12-20,İzmit,Bayraktar Mh.,Tarla,Tarım,3379.0,2600000.0,769.4584196507842,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.7720438,30.09007892
+P0272,2026-12-20,İzmit,Orhaniye Mh.,Villa,Konut,3432.0,6670000.0,1943.4731934731935,0.4,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.8495458,30.07607197
+P0273,2026-12-20,İzmit,Ambarcı Mh.,Tarla,Tarım,11255.0,5500000.0,488.6717014660151,,,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.88810501,30.19625805
+P0274,2026-12-20,İzmit,Kaynarca Mh.,Tarla,Tarım,668.0,1675999.0,2508.9805389221556,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.88678861135871,29.938375912536625
+P0275,2026-12-20,İzmit,Güvercinlik Mh.,Konut,Konut,577.0,1100000.0,1906.4124783362217,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.895482662937944,30.175666241777794
+P0276,2026-12-20,İzmit,Ambarcı Mh.,Tarla,Tarım,677.0,1950000.0,2880.354505169867,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.8785970156481,30.19289077661706
+P0277,2026-12-20,İzmit,Bağlıca Mh.,Tarla,Tarım,3851.0,5750000.0,1493.1186704752013,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.927587572683116,30.19525194100631
+P0278,2026-12-20,İzmit,Kabaoğlu Mh.,Konut,Konut,370.0,5250000.0,14189.18918918919,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.78442584039226,29.92268248914523
+P0279,2026-12-20,İzmit,Yenidoğan Mh.,Konut,Konut,318.0,3750000.0,11792.452830188678,,,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.77191718636682,29.90218106657267
+P0280,2026-12-20,İzmit,Eseler Mh.,Konut,Konut,687.0,4800000.0,6986.899563318777,0.1,6.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.79152881664781,30.064842568786652
+P0281,2026-12-20,İzmit,Turgut Mah.,Konut,Konut,208.0,3990000.0,19182.69230769231,0.35,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.77278673735375,29.91618360031581
+P0282,2026-12-20,İzmit,Balören Mh.,Tarla,Tarım,1610.0,4500000.0,2795.031055900621,0.05,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.8442837821822,30.118441548805745
+P0283,2026-12-20,İzmit,Yenidoğan Mh.,Konut,Konut,1075.0,9750000.0,9069.767441860466,0.3,6.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.77330885876054,29.904909262776055
+P0284,2026-12-20,İzmit,Çayırköy Mh.,Konut,Konut,5351.0,112000000.0,20930.667165015886,1.2,24.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.80065235713209,29.99076782637511
+P0285,2026-12-20,İzmit,Sepetçi Mh.,Tarla,Tarım,1816.0,5500000.0,3028.6343612334804,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.82378079339164,29.989887407046147
+P0286,2026-12-20,İzmit,Arızlı Mh.,Tarla,Tarım,10475.0,10475000.0,1000.0,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.80628165531964,29.90910767727487
+P0287,2026-12-20,İzmit,Yassıbağ Mh.,Konut,Konut,813.0,1800000.0,2214.0221402214024,0.4,6.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.83477493010938,30.019973021569175
+P0288,2026-12-20,İzmit,Çubukluosmaniye Mh.,Tarla,Tarım,1364.0,7000000.0,5131.964809384164,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.863881184098446,30.04687587124057
+P0289,2026-12-20,İzmit,Gökçeören Mh.,Tarla,Tarım,3067.0,3150000.0,1027.0622758395828,0.05,6.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.8709543694492,29.968902402200925
+P0290,2026-12-20,İzmit,Kabaoğlu Mh.,Konut,Konut,1166.0,12000000.0,10291.595197255574,0.4,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.797165513288114,29.94121661086479
+P0291,2026-12-20,İzmit,Tüysüzler Mh.,Konut,Konut,323.0,4850000.0,15015.47987616099,0.5,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.78344448159337,29.91571505207581
+P0292,2026-12-20,İzmit,Gedikli Mh.,Tarla,Tarım,3434.0,2990000.0,870.7047175305765,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.79976502588795,30.12386353380322
+P0293,2026-12-20,İzmit,Tüysüzler Mh.,Villa,Konut,310.0,4100000.0,13225.806451612903,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.78152746645286,29.91861587301658
+P0294,2026-12-20,İzmit,Balören Mh.,Tarla,Tarım,7124.0,2750000.0,386.01909039865245,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.83130637387907,30.1242587857666
+P0295,2026-12-20,İzmit,Kabaoğlu Mh.,Konut,Konut,1691.0,28500000.0,16853.932584269663,0.4,6.5,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.82043131813323,29.93005637915142
+P0296,2026-12-20,İzmit,Yassıbağ Mh.,Tarla,Tarım,1568.0,4250000.0,2710.4591836734694,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.82581310528032,30.0417353591446
+P0297,2026-12-21,İzmit,Sarışeyh Mh.,Tarla,Tarım,1685.0,1850000.0,1097.9228486646884,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.94085233573153,30.05069470608296
+P0298,2026-12-21,İzmit,Çağırgan Mh.,Tarla,Tarım,9625.0,13000000.0,1350.6493506493507,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.938302830667325,29.95494113530072
+P0299,2026-12-21,İzmit,Bekirdere Mah.,Konut,Konut,213.0,2700000.0,12676.05633802817,0.5,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.77751015449962,29.952184701256666
+P0300,2026-12-21,İzmit,Emirhan Mh.,Tarla,Tarım,5665.0,4550000.0,803.1774051191527,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.80819782922715,30.07239405065775
+P0301,2026-12-21,İzmit,Yenice Mh.,Tarla,Tarım,2256.0,990000.0,438.82978723404256,,,Hisseli Tapu,Hisseli,Kesin (ilan haritası),40.886665844478586,30.239067694470847
+P0302,2026-12-21,İzmit,Bayraktar Mh.,Özel Kullanım,Diğer,647.0,15000000.0,23183.925811437402,0.2,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.77409723,30.0697101
+P0303,2026-12-21,İzmit,Böğürgen Mh.,Arazi,Diğer,7454.0,3400000.0,456.13093640998125,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.89698761,30.01148313
+P0304,2026-12-21,İzmit,Bağlıca Mh.,Tarla,Tarım,4617.0,4500000.0,974.6588693957115,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.90368751,30.19465316
+P0305,2026-12-21,İzmit,Bulduk Mh.,Tarla,Tarım,5426.0,6725000.0,1239.4028750460745,,,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.95329400500003,29.931973307197776
+P0306,2026-12-21,İzmit,Yassıbağ Mh.,Konut,Konut,1923.0,9750000.0,5070.202808112324,0.2,6.5,Müstakil Tapulu,Müstakil,Kesin (ilan haritası),40.834983050542945,30.01756352564443

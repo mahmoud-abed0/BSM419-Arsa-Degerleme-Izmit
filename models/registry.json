@@ -1,0 +1,25 @@
+{
+  "current": "v1",
+  "versions": [
+    {
+      "version": "v1",
+      "file": "model_v1.joblib",
+      "model": "LightGBM",
+      "params": {
+        "n_estimators": 600,
+        "num_leaves": 15,
+        "learning_rate": 0.08,
+        "min_child_samples": 5,
+        "subsample": 0.8,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.8
+      },
+      "date": "2026-12-22 19:42",
+      "n_train": 304,
+      "cv_r2": 0.6962678147895704,
+      "cv_rmse": 5580.279770205698,
+      "cv_mae": 2604.7791294912145,
+      "note": "İlk model (toplanan ilanlar)"
+    }
+  ]
+}

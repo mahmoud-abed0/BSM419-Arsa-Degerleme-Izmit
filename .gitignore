@@ -1,0 +1,20 @@
+# environment
+.venv/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+
+# PRIVATE: raw listings (listing numbers, URLs, collectors) — never publish (project rule)
+data/raw/
+data/private/
+report/Private_*
+report/screenshots/*_private*
+
+# uploads made through the web app (rebuilt by the app)
+data/processed/uploaded_listings.csv
+
+# archives and Office lock files
+*.zip
+*.rar
+~$*

@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>İlan tamamlama aracı — İzmit</title>
+<link rel="preconnect" href="https://fonts.gstatic.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--g:#00463c;--g2:#0b5d50;--lime:#e6f5c8;--coral:#ff6f59;--ink:#14201d;--mut:#5b6b67;--line:#d9e2df;--bg:#f6f8f7;--ok:#1a9850;--warn:#c2410c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif}
+button,input,select,textarea{font:inherit}
+a{color:var(--g2)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--g);color:#fff;padding:14px 20px}
+header h1{margin:0;font-size:22px;line-height:1.2}
+header p{margin:2px 0 10px;color:var(--lime);font-size:14px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.bar label{font-size:13px;color:var(--lime)}
+.bar select,.bar input[type=file]{background:#fff;color:var(--ink);border:0;border-radius:8px;padding:8px 10px;font-size:15px}
+.btn{border:0;border-radius:8px;padding:10px 14px;font-weight:600;cursor:pointer;min-height:42px}
+.btn.main{background:var(--g);color:#fff}.btn.lime{background:var(--lime);color:var(--g)}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}.btn.red{background:#fff;color:#b42318;border:1px solid #f3b3a8}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--coral);outline-offset:1px}
+.prog{flex:1 1 220px;min-width:200px}
+.prog .track{height:10px;background:rgba(255,255,255,.2);border-radius:6px;overflow:hidden}
+.prog .fill{height:100%;background:var(--lime);width:0}
+.prog span{font-size:13px;color:var(--lime)}
+</style>
+<header>
+  <h1>İlan tamamlama aracı — İzmit arsa ilanları</h1>
+  <p>Her ilanı açın, bilgilerini kopyalayıp yapıştırın, konumu ekleyin, kaydedin. Veriler yalnızca bu bilgisayarda kalır.</p>
+  <div class="bar">
+    <label for="file">Excel dosyası</label>
+    <input type="file" id="file" accept=".xlsx,.xls">
+    <label for="member">Ben</label>
+    <select id="member">
+      <option value="Mahmoud">Mahmoud M H Abed</option>
+      <option value="Ahmad">Ahmad Shadab Nazari</option>
+      <option value="Faizullah">Faizullah Faizy</option>
+    </select>
+    <label style="display:flex;gap:6px;align-items:center;color:#fff"><input type="checkbox" id="all"> Tüm ilanları göster</label>
+    <div class="prog"><div class="track"><div class="fill" id="pfill"></div></div><span id="ptext">Dosya yüklenmedi</span></div>
+    <button class="btn lime" id="save">Excel olarak kaydet</button>
+  </div>
+</header>
+
+<style>
+main{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:16px;max-width:1300px;margin:16px auto;padding:0 16px}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}aside{max-height:260px}}
+aside{background:#fff;border:1px solid var(--line);border-radius:10px;display:flex;flex-direction:column;max-height:calc(100vh - 170px)}
+.filt{display:flex;gap:4px;padding:8px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.filt button{border:1px solid var(--line);background:#fff;border-radius:16px;padding:4px 10px;font-size:13px;cursor:pointer}
+.filt button[aria-pressed=true]{background:var(--g);color:#fff;border-color:var(--g)}
+#list{overflow:auto;flex:1}
+#list button{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:8px;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid #eef2f1;padding:8px 10px;cursor:pointer;font-size:13px}
+#list button[aria-current=true]{background:var(--lime)}
+#list .dot{width:10px;height:10px;border-radius:50%;background:#c9d3d0}
+#list .done .dot{background:var(--ok)}#list .removed .dot{background:#b42318}
+#list small{color:var(--mut)}
+.empty{padding:40px 20px;text-align:center;color:var(--mut)}
+</style>
+<main>
+<aside>
+  <div class="filt" id="filt">
+    <button data-f="all" aria-pressed="true">Hepsi</button>
+    <button data-f="todo" aria-pressed="false">Eksik</button>
+    <button data-f="done" aria-pressed="false">Tamam</button>
+    <button data-f="removed" aria-pressed="false">Kaldırılan</button>
+  </div>
+  <div id="list"><div class="empty">Önce Excel dosyasını seçin.</div></div>
+</aside>
+
+<style>
+#card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:baseline}
+.top h2{margin:0;font-size:20px;line-height:1.25}
+.meta{color:var(--mut);font-size:14px;margin:4px 0 0}
+.id{font-weight:700;font-size:15px}
+.step{border-top:1px solid var(--line);margin-top:14px;padding-top:12px}
+.step h3{margin:0 0 8px;font-size:15px;color:var(--g)}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.links a{display:inline-flex;align-items:center;min-height:40px;padding:6px 12px;border:1px solid var(--line);border-radius:8px;text-decoration:none;font-weight:600}
+textarea{width:100%;min-height:120px;border:1px solid var(--line);border-radius:8px;padding:10px;font-size:14px;resize:vertical}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+.grid label,.coord label{display:block;font-size:12px;color:var(--mut);margin-bottom:2px}
+.grid input,.coord input{width:100%;border:1px solid var(--line);border-radius:8px;padding:9px 10px;font-size:16px}
+.grid .wide{grid-column:1/-1}
+input.auto{background:#f0faf0}
+.coord{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:end}
+.radios{display:flex;gap:14px;flex-wrap:wrap;margin-top:8px}
+.radios label{display:flex;gap:6px;align-items:center;font-size:14px;color:var(--ink)}
+.msgs{margin-top:12px}
+.msgs p{margin:4px 0;padding:8px 10px;border-radius:8px;font-size:14px}
+.msgs .w{background:#fff3ed;color:var(--warn)}.msgs .o{background:#ecf8ef;color:#14532d}
+.msgs .e{background:#fde8e6;color:#9b1c13;font-weight:600;border-left:5px solid #d92d20}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.note{color:var(--mut);font-size:13px;margin-top:8px}
+</style>
+<section id="card"><div class="empty">Dosya yüklenince ilk eksik ilan burada açılır.</div></section>
+</main>
+
+<style>
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
+#toast.on{opacity:1}
+</style>
+<div id="toast" role="status"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script>
+{
+const MAHALLE = {"Arızlı Mh.": "Mahmoud", "Balören Mh.": "Mahmoud", "Bulduk Mh.": "Mahmoud", "Doğan Mh.": "Mahmoud", "Düğmeciler Mh.": "Mahmoud", "Erenler Mah.": "Mahmoud", "Eseler Mh.": "Mahmoud", "Gedikli Mh.": "Mahmoud", "Gökçeören Mh.": "Mahmoud", "Gülbahçe Kadriye Mh.": "Mahmoud", "Gündoğdu Mh.": "Mahmoud", "Kabaoğlu Mh.": "Mahmoud", "Karadenizliler Mah.": "Mahmoud", "M. Alipaşa Mh.": "Mahmoud", "Mecidiye Mh.": "Mahmoud", "Sepetçi Mh.": "Mahmoud", "Turgut Mah.": "Mahmoud", "Tüysüzler Mh.": "Mahmoud", "Yassıbağ Mh.": "Mahmoud", "Yenidoğan Mh.": "Mahmoud", "Çayırköy Mh.": "Mahmoud", "Çubukluosmaniye Mh.": "Mahmoud", "Akmeşe Atatürk Mh.": "Ahmad", "Akmeşe Cumhuriyet Mh.": "Ahmad", "Akpınar Mh.": "Ahmad", "Alikahya Merkez Mah.": "Ahmad", "Arpalıkihsaniye Mh.": "Ahmad", "Bekirdere Mah.": "Ahmad", "Biberoğlu Mh.": "Ahmad", "Cedit Mah.": "Ahmad", "Durhasan Mh.": "Ahmad", "Kadıköy Mh.": "Ahmad", "Kulfallı Mh.": "Ahmad", "Kısalar Mh.": "Ahmad", "Nebihoca Mh.": "Ahmad", "Sanayi Mah.": "Ahmad", "Serdar Mah.": "Ahmad", "Süleymaniye Mh.": "Ahmad", "Süverler Mh.": "Ahmad", "Topçular Mh.": "Ahmad", "Yenice Mh.": "Ahmad", "Yeşilova Mh.": "Ahmad", "Zeytinburnu Mh.": "Ahmad", "Çağırgan Mh.": "Ahmad", "Şahinler Mh.": "Ahmad", "Alikahya Atatürk Mh.": "Faizullah", "Alikahya Fatih Mah.": "Faizullah", "Ambarcı Mh.": "Faizullah", "Bayraktar Mh.": "Faizullah", "Bağlıca Mh.": "Faizullah", "Böğürgen Mh.": "Faizullah", "Emirhan Mh.": "Faizullah", "Güvercinlik Mh.": "Faizullah", "Hakaniye Mh.": "Faizullah", "Karaabdülbaki Mh.": "Faizullah", "Kaynarca Mh.": "Faizullah", "Kocatepe Mah.": "Faizullah", "Kozluk Mah.": "Faizullah", "Kulmahmut Mh.": "Faizullah", "Kurtdere Mh.": "Faizullah", "Orhaniye Mh.": "Faizullah", "Ortaburun Mh.": "Faizullah", "Sapakpınar Mh.": "Faizullah", "Sarışeyh Mh.": "Faizullah", "Sekbanlı Mh.": "Faizullah", "Tavşantepe Mh.": "Faizullah", "Yeni Mah.": "Faizullah", "Yenişehir Mh.": "Faizullah"};
+const NAMES = {Mahmoud: "Mahmoud M H Abed", Ahmad: "Ahmad Shadab Nazari", Faizullah: "Faizullah Faizy"};
+const BBOX = [29.70, 40.65, 30.30, 41.05];
+const KONUM = {k: "Kesin (ilan haritası)", y: "Yaklaşık (mahalle / sokak)"};
+const $ = id => document.getElementById(id);
+let rows = [], fileKey = "", filter = "all", curKey = null;
+
+// ───────── helpers ─────────
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const low = s => String(s ?? "").toLocaleLowerCase("tr").replace(/\s+/g, " ").trim();
+const fmt = n => Number.isFinite(n) ? Math.round(n).toLocaleString("tr-TR") : "—";
+function num(v, big = true) {
+  if (typeof v === "number") return v;
+  let s = String(v ?? "").replace(/[^0-9.,-]/g, "");
+  if (!/\d/.test(s)) return NaN;
+  if (s.includes(".") && s.includes(",")) {
+    const dec = s.lastIndexOf(",") > s.lastIndexOf(".") ? "," : ".";
+    s = s.split(dec === "," ? "." : ",").join("").replace(",", ".");
+  } else if ((s.match(/[.,]/g) || []).length > 1) s = s.replace(/[.,]/g, "");
+  else if (/[.,]/.test(s)) { const t = s.split(/[.,]/)[1]; s = big && t.length === 3 ? s.replace(/[.,]/, "") : s.replace(",", "."); }
+  return parseFloat(s);
+}
+const AY = {ocak: 1, şubat: 2, mart: 3, nisan: 4, mayıs: 5, haziran: 6, temmuz: 7, ağustos: 8, eylül: 9, ekim: 10, kasım: 11, aralık: 12};
+function dateStr(v) {                       // → DD.MM.YYYY
+  if (v instanceof Date && !isNaN(v)) return `${String(v.getDate()).padStart(2, "0")}.${String(v.getMonth() + 1).padStart(2, "0")}.${v.getFullYear()}`;
+  const s = String(v ?? "").trim();
+  let m = s.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/); if (m) return `${m[3].padStart(2, "0")}.${m[2].padStart(2, "0")}.${m[1]}`;
+  m = s.match(/^(\d{1,2})[./](\d{1,2})[./](\d{4})/); if (m) return `${m[1].padStart(2, "0")}.${m[2].padStart(2, "0")}.${m[3]}`;
+  m = low(s).match(/(\d{1,2})\s+([a-zçğıöşü]+)\s+(\d{4})/); if (m && AY[m[2]]) return `${m[1].padStart(2, "0")}.${String(AY[m[2]]).padStart(2, "0")}.${m[3]}`;
+  return s;
+}
+const today = () => dateStr(new Date());
+const urlId = u => (String(u ?? "").match(/(\d{9,11})(?=\/(?:detay|detail)|\/?(?:$|[?#]))/) || [])[1] || "";
+const meters = (a, b) => Math.hypot((a.lat - b.lat) * 111320, (a.lon - b.lon) * 84300);
+function coord(s) {
+  const t = String(s ?? "").match(/-?\d+[.,]\d+/g);
+  if (!t || t.length !== 2) return null;
+  let [a, b] = t.map(x => parseFloat(x.replace(",", ".")));
+  if (a >= 28 && a <= 31.5 && b >= 40 && b <= 42) [a, b] = [b, a];
+  return {lat: a, lon: b, inside: b >= BBOX[0] && b <= BBOX[2] && a >= BBOX[1] && a <= BBOX[3]};
+}
+
+// ───────── paste parser: sahibinden / emlakjet info box, or "Kaks:0.50; Gabari:..." notes ─────────
+const LABELS = [
+  ["m2fiyat", ["m² fiyatı", "m2 fiyatı", "metrekare fiyatı"]], ["ilan_no", ["ilan no", "ilan numarası"]],
+  ["ilan_tarihi", ["ilan tarihi", "ilan güncelleme tarihi"]], ["imar", ["imar durumu"]], ["kaks", ["kaks (emsal)", "kaks/emsal", "kaks", "emsal"]],
+  ["gabari", ["gabari"]], ["tapu", ["tapu durumu"]], ["kimden", ["kimden"]], ["ada", ["ada no", "ada"]],
+  ["parsel", ["parsel no", "parsel"]], ["pafta", ["pafta no"]], ["m2", ["m² (net)", "m² (brüt)", "m²", "m2", "metrekare"]],
+  ["kredi", ["krediye uygunluk", "kredi"]], ["takas", ["takas"]], ["tip", ["emlak tipi"]], ["fiyat", ["fiyat"]]];
+const ALL = LABELS.flatMap(([k, ls]) => ls.map(l => [k, l])).sort((a, b) => b[1].length - a[1].length);
+const NUMERIC = new Set(["ada", "parsel", "m2", "m2fiyat", "kaks", "gabari", "ilan_no", "fiyat", "pafta"]);
+function labelOf(line) {
+  // "İmar Durumu: Konut", "İmar Durumu\tKonut", "İmar Durumu" (value on the next line) and, as Chrome
+  // sometimes copies it, "İmar DurumuKonut" / "Parsel No1" with no space at all
+  const n = low(line);
+  for (const [k, l] of ALL) {
+    if (!n.startsWith(l)) continue;
+    const rest = line.trim().slice(l.length);
+    const sep = rest === "" || /^[\s:：\t=]/.test(rest);
+    const v = rest.replace(/^[\s:：\t=]+/, "").trim();
+    if (sep) return [k, v];
+    if (NUMERIC.has(k) && !/^([\d.,]+|belirtilmemiş|serbest|yok)/i.test(v)) continue;   // "Adapazarı" is not "Ada"
+    return [k, v];
+  }
+  return null;
+}
+function parseInfo(text) {
+  const out = {}, free = [];
+  const lines = String(text ?? "").split(/\r?\n|;|\|/).map(s => s.trim()).filter(Boolean);
+  for (let i = 0; i < lines.length; i++) {
+    const hit = labelOf(lines[i]);
+    if (!hit) { free.push(lines[i]); continue; }
+    let [k, v] = hit;
+    if (!v && i + 1 < lines.length && !labelOf(lines[i + 1])) v = lines[++i];
+    if (v && !(k in out)) out[k] = v;
+  }
+  const u = String(text ?? "").match(/https?:\/\/\S+/); if (u) out.url = u[0];
+  const plain = String(text ?? "").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1");          // markdown links → text
+  const mh = plain.match(/İzmit\s*\/\s*([^\/\n]*?(?:Mh\.|Mah\.|Mahallesi))/i) ||
+             plain.split(/\r?\n/).map(s => s.trim()).filter(s => s.length < 40).join("\n").match(/^(.*?(?:Mh\.|Mah\.|Mahallesi))\s*$/m);
+  if (mh) out.mahalle = mh[1].trim();
+  for (const f of free) {                              // the asking price is shown without a label: "39.900.000 TL"
+    const tl = f.match(/([\d.]{5,})\s*(TL|₺)(?!\s*\/)/);
+    if (tl && !out.fiyat) out.fiyat = tl[1];
+  }
+  const ll = String(text ?? "").match(/(-?\d{1,2}[.,]\d{4,})\s*,\s*(-?\d{1,3}[.,]\d{4,})/);   // coordinate pasted in the same box
+  if (ll) out.coord = `${ll[1]}, ${ll[2]}`;
+  if (out.ilan_tarihi) out.ilan_tarihi = dateStr(out.ilan_tarihi);
+  for (const k of ["ada", "parsel", "ilan_no"]) if (out[k] && /^[\d.]+$/.test(out[k])) out[k] = out[k].replace(/\./g, "");   // 8.216 → 8216
+  return out;
+}
+
+// ───────── load ─────────
+function readBook(wb, name) {
+  const tpl = wb.SheetNames.includes("Ilanlar");
+  const ws = wb.Sheets[tpl ? "Ilanlar" : wb.SheetNames[0]];
+  const data = XLSX.utils.sheet_to_json(ws, {defval: "", raw: true});
+  const out = [];
+  data.forEach((r, i) => {
+    let x;
+    if (tpl) {
+      if (/ÖRNEK/i.test(String(r.not)) || String(r.ilan_no) === "1234567890") return;
+      if (!r.ilan_no && !r.fiyat_tl && !r.not) return;
+      const short = String(r.toplayan || "").split(" ")[0];
+      x = {ilan_no: String(r.ilan_no || "").replace(/\.0$/, ""), title: String(r.not || "").replace(/^\[liste #\d+\]\s*/, ""),
+           mahalle: r.mahalle, m2: num(r.m2), fiyat: num(r.fiyat_tl), imar: r.imar_durumu, tapu: r.tapu_durumu,
+           ilan_tarihi: dateStr(r.ilan_tarihi), site: r.site || "sahibinden.com", url: r.url, kaks: r.kaks_emsal,
+           gabari: r.gabari, kimden: r.kimden, ada: r.ada_no, parsel: r.parsel_no, coord: r.koordinat,
+           konum: String(r.konum_dogrulugu).startsWith("Kesin") ? "k" : (String(r.konum_dogrulugu).startsWith("Yak") ? "y" : ""),
+           toplama: dateStr(r.toplama_tarihi), member: NAMES[short] ? short : (MAHALLE[r.mahalle] || "Diğer"), by: NAMES[short] ? short : "",
+           status: r.tamamlandi === "kaldırıldı" ? "removed" : (r.tamamlandi === "evet" ? "done" : "todo")};
+    } else {
+      if (!r.ilan_no && !r.price_tl && !r.title) return;
+      const latlon = r.lat && r.lon ? `${r.lat}, ${r.lon}` : "";
+      x = {ilan_no: String(r.ilan_no || "").replace(/\.0$/, ""), title: r.title, mahalle: r.mahalle, m2: num(r.area_m2),
+           fiyat: num(r.price_tl), imar: r.imar_durumu, tapu: r.tapu_durumu, ilan_tarihi: dateStr(r.listing_date),
+           site: /sahibinden/i.test(r.source_site) ? "sahibinden.com" : (r.source_site || "sahibinden.com"), url: r.url || "",
+           kaks: r.kaks_emsal || "", gabari: r.gabari || "", kimden: r.kimden || "", ada: "", parsel: "", coord: latlon,
+           konum: "", toplama: "", member: MAHALLE[r.mahalle] || "Diğer", by: "", status: "todo", notes: r.notes};
+      const p = parseInfo(r.notes);                     // details already typed in the notes column
+      for (const [k, f] of [["kaks", "kaks"], ["gabari", "gabari"], ["kimden", "kimden"], ["ada", "ada"], ["parsel", "parsel"], ["imar", "imar"], ["tapu", "tapu"]])
+        if (p[k] && !x[f]) x[f] = p[k];
+    }
+    x.key = x.ilan_no || `r${i}`;
+    x.paste = "";
+    out.push(x);
+  });
+  return out;
+}
+function storeKey() { return "ilanAraci.v1." + fileKey; }
+function persist() { try { localStorage.setItem(storeKey(), JSON.stringify(rows)); } catch (e) { /* storage may be off */ } }
+function savedOk(r) {           // a saved row is restored only if it is consistent
+  if (r.status === "removed") return true;
+  const c = coord(r.coord), id = urlId(r.url);
+  if (!c || !c.inside) return false;
+  if (id && id !== r.ilan_no) return false;
+  return r.ilan_no === r.key || r.replaced === true;
+}
+function restore() {
+  // every listing saved in this browser, whatever the Excel file was called: matched by İlan No
+  const best = {};
+  try {
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (!k || !k.startsWith("ilanAraci.v1.")) continue;
+      const s = JSON.parse(localStorage.getItem(k) || "null");
+      if (!Array.isArray(s)) continue;
+      for (const r of s) {
+        if (!r || !r.key || !r.status || r.status === "todo" || !savedOk(r)) continue;
+        const b = best[r.key];
+        if (!b || (b.status !== "done" && r.status === "done")) best[r.key] = r;
+      }
+    }
+  } catch (e) { }
+  // two saved listings with the same coordinate or the same İlan No: neither is trusted
+  const vals = Object.values(best).filter(r => r.status === "done");
+  for (const a of vals) for (const o of vals) {
+    if (a === o) continue;
+    const ca = coord(a.coord), co = coord(o.coord);
+    if (a.ilan_no === o.ilan_no || (ca && co && meters(ca, co) < 5)) { delete best[a.key]; delete best[o.key]; }
+  }
+  let n = 0;
+  rows = rows.map(r => best[r.key] ? (n++, {...r, ...best[r.key], member: r.member}) : r);
+  return n;
+}
+$("file").addEventListener("change", async e => {
+  const f = e.target.files[0]; if (!f) return;
+  if (!window.XLSX) { toast("Excel kütüphanesi yüklenemedi: internet bağlantısını kontrol edin."); return; }
+  const wb = XLSX.read(await f.arrayBuffer(), {type: "array", cellDates: true});
+  rows = readBook(wb, f.name);
+  fileKey = f.name + ":" + rows.length;
+  const n = restore();
+  if (n) toast(`${n} kayıtlı ilan bu tarayıcıdan geri yüklendi. Hemen 'Excel olarak kaydet' ile yedek alın.`);
+  curKey = null; render(); openNext();
+});
+$("member").addEventListener("change", () => { curKey = null; render(); openNext(); });
+$("all").addEventListener("change", () => { curKey = null; render(); openNext(); });
+for (const b of $("filt").querySelectorAll("button")) b.addEventListener("click", () => {
+  filter = b.dataset.f; for (const o of $("filt").querySelectorAll("button")) o.setAttribute("aria-pressed", o === b); renderList();
+});
+
+// ───────── views ─────────
+const mine = () => rows.filter(r => $("all").checked || r.member === $("member").value);
+function render() { renderList(); renderProg(); renderCard(); }
+function renderProg() {
+  const m = mine(), d = m.filter(r => r.status === "done").length, x = m.filter(r => r.status === "removed").length;
+  $("pfill").style.width = m.length ? `${(d + x) / m.length * 100}%` : "0";
+  $("ptext").textContent = m.length ? `${d} tamam · ${x} kaldırılmış · ${m.length - d - x} eksik (toplam ${m.length})` : "Dosya yüklenmedi";
+}
+function renderList() {
+  const m = mine().filter(r => filter === "all" || r.status === filter);
+  $("list").innerHTML = m.length ? m.map(r => `<button class="${r.status}" data-k="${esc(r.key)}" aria-current="${r.key === curKey}">
+      <span class="dot"></span><span>${esc(r.mahalle)}<br><small>${esc(r.ilan_no || "numara yok")}</small></span><small>${fmt(r.m2)} m²</small></button>`).join("")
+    : `<div class="empty">Bu listede ilan yok.</div>`;
+  for (const b of $("list").querySelectorAll("button")) b.addEventListener("click", () => { curKey = b.dataset.k; render(); });
+}
+function openNext() {
+  const m = mine();
+  const i = m.findIndex(r => r.key === curKey);
+  const nxt = m.slice(i + 1).find(r => r.status === "todo") || m.find(r => r.status === "todo");
+  curKey = nxt ? nxt.key : (m[0] ? m[0].key : null);
+  render();
+  if (!nxt && m.length) toast("Tüm ilanlar tamamlandı. 'Excel olarak kaydet' ile dosyayı indirin.");
+}
+const F = [["url", "İlan bağlantısı (URL)", "wide"], ["mahalle", "Mahalle"], ["imar", "İmar durumu"], ["kaks", "Kaks (emsal)"], ["gabari", "Gabari"],
+  ["tapu", "Tapu durumu"], ["kimden", "Kimden"], ["ada", "Ada no"], ["parsel", "Parsel no"], ["m2", "Alan (m²)"],
+  ["fiyat", "Fiyat (TL)"], ["ilan_tarihi", "İlan tarihi"], ["ilan_no", "İlan no"]];
+function renderCard() {
+  const r = rows.find(x => x.key === curKey);
+  if (!r) { $("card").innerHTML = `<div class="empty">${rows.length ? "Bu kişiye ait ilan yok: 'Tüm ilanları göster'i işaretleyin." : "Dosya yüklenince ilk eksik ilan burada açılır."}</div>`; return; }
+  const m = mine(), idx = m.indexOf(r) + 1;
+  const q = encodeURIComponent(`sahibinden ${r.ilan_no || r.title || ""}`);
+  const mq = encodeURIComponent(`${r.mahalle || ""} İzmit Kocaeli`);
+  $("card").innerHTML = `
+  <div class="top"><h2>${esc(r.title || "(başlık yok)")}</h2><span class="id">${idx} / ${m.length}</span></div>
+  <p class="meta">${esc(r.mahalle)} · ${fmt(r.m2)} m² · ${fmt(r.fiyat)} TL · ${fmt(r.fiyat / r.m2)} TL/m² · ilan tarihi ${esc(r.ilan_tarihi)} · İlan No <b>${esc(r.ilan_no || "yok")}</b>
+    <button class="btn ghost" id="cp" style="min-height:32px;padding:4px 10px;margin-left:4px">Kopyala</button></p>
+  <div class="step"><h3>1 · İlanı açın</h3><div class="links">
+    <a href="https://www.google.com/search?q=${q}" target="_blank" rel="noopener">İlanı bul (Google)</a>
+    <a href="https://www.google.com/maps/search/?api=1&query=${mq}" target="_blank" rel="noopener">Mahalleyi haritada aç</a>
+    <a href="https://parselsorgu.tkgm.gov.tr/" target="_blank" rel="noopener">TKGM parsel sorgu</a></div>
+    <p class="note">Bulamazsanız sahibinden'in arama kutusuna İlan No'yu yapıştırın. İlan kaldırılmışsa aşağıdaki "İlan kaldırılmış" düğmesine basın.</p>
+    <label class="note" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="repl" ${r.replaced ? "checked" : ""}>
+      Bu ilan kaldırılmış; bu satıra aynı mahalleden <b>yeni bir ilan</b> giriyorum</label></div>
+  <div class="step"><h3>2 · İlan bilgilerini kopyalayıp buraya yapıştırın</h3>
+    <textarea id="paste" placeholder="İlan sayfasındaki bilgi kutusunu (İlan No … Takas) fareyle seçin, Ctrl+C, burada Ctrl+V. Bağlantıyı ve koordinatı da aynı kutuya yapıştırabilirsiniz.">${esc(r.paste)}</textarea>
+    <div class="grid" style="margin-top:10px">${F.map(([k, l, c]) => `<div class="${c || ""}"><label for="f_${k}">${l}</label>
+      <input id="f_${k}" value="${esc(k === "m2" || k === "fiyat" ? (Number.isFinite(r[k]) ? r[k] : "") : r[k])}"></div>`).join("")}</div></div>
+  <div class="step"><h3>3 · Konum</h3>
+    <div class="coord"><div><label for="f_coord">Koordinat (Google Maps'te sağ tık → ilk satırdaki sayı, ya da TKGM'den)</label>
+      <input id="f_coord" placeholder="40.82659, 29.97989" value="${esc(r.coord)}"></div>
+      <a class="btn ghost" id="chk" href="#" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;text-decoration:none">Haritada kontrol et</a></div>
+    <div class="radios"><label><input type="radio" name="konum" value="k" ${r.konum === "k" ? "checked" : ""}> Kesin (parselin kendisi)</label>
+      <label><input type="radio" name="konum" value="y" ${r.konum === "y" ? "checked" : ""}> Yaklaşık (mahalle / sokak)</label></div></div>
+  <div class="msgs" id="msgs"></div>
+  <div class="actions"><button class="btn main" id="ok">Kaydet ve sonraki (Ctrl+Enter)</button>
+    <button class="btn ghost" id="skip">Atla</button><button class="btn red" id="rm">İlan kaldırılmış</button>
+    ${r.status !== "todo" ? `<button class="btn ghost" id="undo">Durumu sıfırla</button>` : ""}</div>`;
+  $("cp").addEventListener("click", () => navigator.clipboard?.writeText(r.ilan_no).then(() => toast("İlan No kopyalandı")).catch(() => {}));
+  $("paste").addEventListener("input", e => {
+    const p = parseInfo(e.target.value); r.paste = e.target.value;
+    const other = p.ilan_no && r.ilan_no && p.ilan_no !== r.ilan_no && !$("repl").checked;
+    if (other) { check(r, p.ilan_no); return; }          // another listing's text: fill nothing
+    const map = {mahalle: ($("repl").checked || !r.mahalle) ? p.mahalle : undefined, url: p.url, imar: p.imar, kaks: p.kaks, gabari: p.gabari, tapu: p.tapu, kimden: p.kimden, ada: p.ada, parsel: p.parsel,
+                 m2: p.m2 ? num(p.m2) : "", fiyat: p.fiyat ? num(p.fiyat) : "", ilan_tarihi: p.ilan_tarihi, ilan_no: p.ilan_no,
+                 coord: p.coord};
+    for (const [k, v] of Object.entries(map)) if (v !== undefined && v !== "" && !(typeof v === "number" && isNaN(v))) { $("f_" + k).value = v; $("f_" + k).classList.add("auto"); }
+    check(r);
+  });
+  for (const k of [...F.map(f => f[0]), "coord"]) $("f_" + k).addEventListener("input", () => check(r));
+  $("repl").addEventListener("change", () => { $("paste").dispatchEvent(new Event("input")); check(r); });
+  $("ok").addEventListener("click", () => save(r));
+  $("skip").addEventListener("click", () => { collect(r); persist(); openNext(); });
+  $("rm").addEventListener("click", () => { collect(r); r.status = "removed"; r.by = $("member").value; persist(); openNext(); });
+  $("undo")?.addEventListener("click", () => { r.status = "todo"; persist(); render(); });
+  check(r);
+}
+function collect(r) {
+  for (const [k] of F) { const v = $("f_" + k).value.trim(); r[k] = k === "m2" || k === "fiyat" ? (v === "" ? NaN : num(v)) : v; }
+  r.coord = $("f_coord").value.trim();
+  r.konum = document.querySelector("input[name=konum]:checked")?.value || "";
+  r.replaced = $("repl").checked;
+  r.key = r.key || r.ilan_no;
+}
+function problems(r, pastedId) {   // blocking errors: the row must describe one real listing
+  const e = [], c = coord($("f_coord").value), id = $("f_ilan_no").value.trim(), uid = urlId($("f_url").value);
+  if (pastedId) e.push(`Yapıştırdığınız bilgiler başka bir ilana ait (İlan No ${pastedId}), bu satır ${r.ilan_no}. Doğru ilanı açın. ` +
+                       `Bu ilan kaldırıldıysa ve yerine yeni ilan giriyorsanız yukarıdaki kutuyu işaretleyin.`);
+  if (!$("repl").checked && r.ilan_no && id && id !== r.ilan_no) e.push(`İlan No değişmiş (${id}); bu satırın ilanı ${r.ilan_no}.`);
+  if (uid && id && uid !== id) e.push(`Bağlantı başka bir ilana ait (bağlantıdaki numara ${uid}, İlan No ${id}).`);
+  if (c && !c.inside) e.push("Koordinat İzmit'in dışında: kontrol edin (enlem 40.65–41.05, boylam 29.70–30.30).");
+  for (const o of rows) {
+    if (o === r || o.status !== "done") continue;
+    if (id && o.ilan_no === id) { e.push(`Bu ilan zaten kaydedildi (satır: ${o.mahalle}, ${o.ilan_no}).`); break; }
+    const oc = coord(o.coord);
+    if (c && oc && meters(c, oc) < 5) { e.push(`Bu koordinat zaten başka bir ilanda kullanıldı (İlan No ${o.ilan_no}). Her ilanın kendi konumu olmalı.`); break; }
+  }
+  return e;
+}
+function check(r, pastedId) {
+  const w = problems(r, pastedId).map(s => ["e", s]), c = coord($("f_coord").value);
+  const m2 = num($("f_m2").value), fy = num($("f_fiyat").value);
+  if (!$("f_url").value.trim()) w.push(["w", "İlan bağlantısı (URL) eksik."]);
+  if (!$("f_coord").value.trim()) w.push(["w", "Koordinat eksik."]);
+  else if (!c) w.push(["w", "Koordinat okunamadı: '40.82659, 29.97989' biçiminde olmalı."]);
+  else if (c.inside) w.push(["o", `Konum: ${c.lat.toFixed(5)}, ${c.lon.toFixed(5)}`]);
+  if (Number.isFinite(r.m2) && Number.isFinite(m2) && Math.abs(m2 - r.m2) / r.m2 > 0.02) w.push(["w", `Alan listedekinden farklı (liste: ${fmt(r.m2)} m²). İlandaki doğru değeri bırakın.`]);
+  if (Number.isFinite(r.fiyat) && Number.isFinite(fy) && Math.abs(fy - r.fiyat) / r.fiyat > 0.02) w.push(["w", `Fiyat listedekinden farklı (liste: ${fmt(r.fiyat)} TL). İlandaki güncel fiyatı bırakın.`]);
+  $("msgs").innerHTML = w.map(([t, s]) => `<p class="${t}">${esc(s)}</p>`).join("");
+  const a = $("chk"); a.href = c ? `https://www.google.com/maps/search/?api=1&query=${c.lat},${c.lon}` : "#";
+}
+function save(r) {
+  collect(r);
+  const c = coord(r.coord);
+  if (!c) { toast("Koordinat olmadan kaydedilemez."); return; }
+  const e = problems(r);
+  if (e.length) { check(r); toast("Kaydedilmedi: kırmızı uyarıyı düzeltin."); return; }
+  if (!r.url) { toast("İlan bağlantısı (URL) olmadan kaydedilemez."); return; }
+  if (!r.konum) { toast("Konum kesin mi yaklaşık mı? Birini seçin."); return; }
+  r.status = "done"; r.toplama = r.toplama || today(); r.by = $("member").value;
+  persist(); toast("Kaydedildi"); openNext();
+}
+document.addEventListener("keydown", e => { if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) { const r = rows.find(x => x.key === curKey); if (r && $("ok")) { e.preventDefault(); save(r); } } });
+
+// ───────── export in the project's template columns ─────────
+$("save").addEventListener("click", () => {
+  if (!rows.length) { toast("Önce bir dosya yükleyin."); return; }
+  const r0 = rows.find(x => x.key === curKey); if (r0 && $("f_url")) collect(r0);
+  persist();
+  const who = $("member").value;
+  const conv = r => ({toplayan: NAMES[r.by] || "", toplama_tarihi: r.toplama, site: r.site, ilan_no: r.ilan_no,
+    ilan_tarihi: r.ilan_tarihi, url: r.url, ilce: "İzmit", mahalle: r.mahalle, imar_durumu: r.imar, m2: Number.isFinite(r.m2) ? r.m2 : "",
+    fiyat_tl: Number.isFinite(r.fiyat) ? r.fiyat : "", unit_tl_m2: Number.isFinite(r.fiyat / r.m2) ? Math.round(r.fiyat / r.m2) : "",
+    kaks_emsal: r.kaks, gabari: r.gabari, tapu_durumu: r.tapu, kimden: r.kimden, koordinat: r.coord,
+    konum_dogrulugu: KONUM[r.konum] || "", not: r.title, ada_no: r.ada, parsel_no: r.parsel,
+    tamamlandi: r.status === "done" ? "evet" : (r.status === "removed" ? "kaldırıldı" : "hayır")});
+  const m = mine();
+  const wb = XLSX.utils.book_new();
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(m.filter(r => r.status !== "removed").map(conv)), "Ilanlar");
+  XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(m.filter(r => r.status === "removed").map(conv)), "Kaldirilan");
+  XLSX.writeFile(wb, `ilanlar_${$("all").checked ? "hepsi" : who.toLowerCase()}.xlsx`);
+  toast("Excel indirildi. Bu dosyayı daha sonra tekrar yükleyip devam edebilirsiniz.");
+});
+let tt; function toast(s) { $("toast").textContent = s; $("toast").classList.add("on"); clearTimeout(tt); tt = setTimeout(() => $("toast").classList.remove("on"), 2600); }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "downloaded": "2026-12-21",
+  "bbox": [
+    29.7,
+    40.65,
+    30.3,
+    41.05
+  ],
+  "source": "OpenStreetMap via Overpass API (ODbL 1.0)",
+  "counts": {
+    "centers": 8,
+    "roads": 1775,
+    "transit": 82,
+    "schools": 288,
+    "hospitals": 33,
+    "parks": 439,
+    "coast": 55
+  }
+}

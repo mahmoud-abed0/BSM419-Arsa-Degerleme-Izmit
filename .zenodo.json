@@ -1,0 +1,16 @@
+{
+  "title": "Karar Destek için CBS ve Makine Öğrenmesi Tabanlı Arsa Değerleme Sistemi — İzmit (Kocaeli)",
+  "upload_type": "software",
+  "description": "<p>GIS and machine-learning based land valuation system (TL/m² and price index) for the İzmit district of Kocaeli, Türkiye, with a web decision support system. BSM419 / CME434 Coğrafi Bilgi Sistemleri final project, Karabük Üniversitesi, Bilgisayar Mühendisliği Bölümü.</p><p>Öğrenciler: Mahmoud M H Abed (2110205622), Ahmad Shadab Nazari (2110205502), Faizullah Faizy (2010205652).</p><p><b>Danışman: Dr. Öğr. Üyesi Sohaib K. M. Abujayyab</b></p><p>Raw listing data (listing numbers, URLs) are not included.</p>",
+  "creators": [
+    {"name": "Abed, Mahmoud M H", "affiliation": "Karabük Üniversitesi"},
+    {"name": "Nazari, Ahmad Shadab", "affiliation": "Karabük Üniversitesi"},
+    {"name": "Faizy, Faizullah", "affiliation": "Karabük Üniversitesi"}
+  ],
+  "contributors": [
+    {"name": "Abujayyab, Sohaib K. M.", "affiliation": "Karabük Üniversitesi", "type": "Supervisor"}
+  ],
+  "keywords": ["land valuation", "arsa değerleme", "GIS", "machine learning", "decision support system",
+               "İzmit", "Kocaeli", "Google Earth Engine", "spatial cross-validation", "SHAP", "Streamlit"],
+  "license": "MIT"
+}
